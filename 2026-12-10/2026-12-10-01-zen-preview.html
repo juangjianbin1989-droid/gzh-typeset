@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2026-12-10-01-zen · 公众号排版预览</title>
+<style>
+  body{margin:0;background:#eef0f2;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif;-webkit-text-size-adjust:100%;}
+  .gzh-toolbar{position:fixed;top:0;left:0;right:0;height:54px;background:#ffffff;box-shadow:0 1px 10px rgba(0,0,0,.08);display:flex;align-items:center;justify-content:space-between;padding:0 16px;z-index:99;}
+  .gzh-hint{font-size:13px;color:#6b7280;line-height:1.4;}
+  .gzh-hint b{color:#111827;}
+  .gzh-copy{background:#059669;color:#fff;border:0;border-radius:9px;padding:10px 20px;font-size:14px;font-weight:700;cursor:pointer;box-shadow:0 3px 10px rgba(5,150,105,.28);white-space:nowrap;transition:transform .08s,background .15s;}
+  .gzh-copy:hover{background:#047857;}
+  .gzh-copy:active{transform:translateY(1px);}
+  .gzh-toast{position:fixed;top:66px;left:50%;transform:translateX(-50%);background:#111827;color:#fff;padding:11px 20px;border-radius:10px;font-size:14px;font-weight:600;opacity:0;pointer-events:none;transition:opacity .25s;z-index:100;box-shadow:0 6px 20px rgba(0,0,0,.25);max-width:88vw;text-align:center;}
+  .gzh-toast.show{opacity:1;}
+  .gzh-stage{max-width:700px;margin:78px auto 64px;padding:0 8px;}
+  @media(max-width:520px){.gzh-hint{max-width:150px;}}
+</style>
+</head>
+<body>
+<div class="gzh-toolbar">
+  <span class="gzh-hint">👇 下方是排版效果 · 点右侧 <b>复制</b> 直接粘到公众号</span>
+  <button class="gzh-copy" id="gzhCopyBtn" onclick="gzhCopy()">📋 复制到公众号</button>
+</div>
+<div class="gzh-toast" id="gzhToast"></div>
+<div class="gzh-stage">
+  <div id="gzh-content">
+<section style="max-width: 677px;margin: 0 auto;background: #FFFFFF;font-family: -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;color: #525252;line-height: 1.9;letter-spacing: 0.3px;overflow-x: hidden;">
+
+  <!-- 组件 2 开头引言卡片 -->
+  <section style="margin: 32px 16px 48px;padding: 40px 24px;border-top: 1px solid #E8E8E8;border-bottom: 1px solid #E8E8E8;text-align: center;">
+    <p style="font-family: 'Noto Serif SC', Georgia, 'Times New Roman', serif;font-size: 19px;font-weight: 600;color: #2B2B2B;margin: 0 0 28px;line-height: 1.85;letter-spacing: 0.8px;">
+      <span leaf="">儿女轮流养老，轮的不是日子，是人心。</span>
+    </p>
+    <p style="font-size: 12px;color: #A3A3A3;margin: 0;letter-spacing: 1.5px;">
+      <span leaf="">—— 本的收藏馆</span>
+    </p>
+  </section>
+
+  <!-- 组件 3 前言导读区域（极简目录） -->
+  <section style="padding: 0 16px 48px;">
+    <p style="font-size: 11px;color: #A3A3A3;margin: 0 0 20px;letter-spacing: 2px;text-transform: uppercase;">
+      <span leaf="">本文脉络</span>
+    </p>
+    <section style="border-top: 1px solid #E8E8E8;">
+      <section style="display: flex;">
+        <section style="flex: 1;padding: 18px 12px 18px 0;border-bottom: 1px solid #E8E8E8;border-right: 1px solid #E8E8E8;margin-right: 16px;">
+          <p style="font-size: 11px;color: #4A5D52;font-weight: 600;margin: 0 0 6px;letter-spacing: 1px;"><span leaf="">01</span></p>
+          <p style="font-size: 13px;color: #2B2B2B;margin: 0;font-weight: 500;line-height: 1.5;"><span leaf="">轮流养老</span></p>
+        </section>
+        <section style="flex: 1;padding: 18px 12px 18px 0;border-bottom: 1px solid #E8E8E8;border-right: 1px solid #E8E8E8;margin-right: 16px;">
+          <p style="font-size: 11px;color: #4A5D52;font-weight: 600;margin: 0 0 6px;letter-spacing: 1px;"><span leaf="">02</span></p>
+          <p style="font-size: 13px;color: #2B2B2B;margin: 0;font-weight: 500;line-height: 1.5;"><span leaf="">布鞋进了垃圾桶</span></p>
+        </section>
+        <section style="flex: 1;padding: 18px 0 18px 0;border-bottom: 1px solid #E8E8E8;">
+          <p style="font-size: 11px;color: #4A5D52;font-weight: 600;margin: 0 0 6px;letter-spacing: 1px;"><span leaf="">03</span></p>
+          <p style="font-size: 13px;color: #2B2B2B;margin: 0;font-weight: 500;line-height: 1.5;"><span leaf="">翻出布鞋</span></p>
+        </section>
+      </section>
+    </section>
+  </section>
+
+  <!-- 组件 4 章节分割线 -->
+  <section style="padding: 0 16px;">
+    <section style="height: 1px;background: #E8E8E8;margin: 64px 0 0;">
+      <span leaf=""><br></span>
+    </section>
+  </section>
+
+  <!-- 第一章 轮流养老 -->
+  <section style="margin-top: 64px;margin-bottom: 32px;padding: 0 16px;">
+    <p style="font-size: 10px;color: #4A5D52;font-weight: 600;letter-spacing: 4px;margin: 0 0 10px;text-transform: uppercase;">
+      <span leaf="">01 · ROTATION</span>
+    </p>
+    <h3 style="font-family: 'Noto Serif SC', Georgia, 'Times New Roman', serif;font-size: 22px;font-weight: 700;color: #2B2B2B;margin: 0 0 16px;letter-spacing: 0.5px;line-height: 1.4;">
+      <span leaf="">轮流养老</span>
+    </h3>
+    <section style="width: 40px;height: 2px;background: #4A5D52;">
+      <span leaf=""><br></span>
+    </section>
+  </section>
+
+  <p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;color: #525252;padding: 0 16px;">
+    <span leaf="">儿女轮流养老，</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">轮的不是日子，是人心</span></span>
+    <span leaf="">。这话是陈老汉说的，他今年72岁，脚上穿着一双</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">千层底布鞋</span></span>
+    <span leaf="">，鞋底一层一层纳得密密实实，鞋面洗得发了白。村里人见了他，都说这双鞋</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">比新鞋还金贵</span></span>
+    <span leaf="">。</span>
+  </p>
+  <p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;color: #525252;padding: 0 16px;">
+    <span leaf="">那双布鞋是他</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">老伴纳的</span></span>
+    <span leaf="">。老伴走两年了，鞋帮磨得发白，鞋口还留着老伴缝的</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">一圈蓝布边</span></span>
+    <span leaf="">，</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">针脚细得像一条线</span></span>
+    <span leaf="">，穿在脚上不磨也不硌。老伴纳鞋的时候，总坐在门口的板凳上，一边纳一边念叨，针线筐就放在手边。</span>
+  </p>
+  <p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;color: #525252;padding: 0 16px;">
+    <span leaf="">老伴在的时候，陈老汉哪儿也不用去，家就是家。老伴一走，三个儿女坐下来商量：大儿子、二女儿、小儿子，</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">每家住一个月</span></span>
+    <span leaf="">，</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">轮流养老</span></span>
+    <span leaf="">，</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">谁也不多担一天</span></span>
+    <span leaf="">。二女儿在外地，回来一趟不容易，轮到她那一个月，老人就去她家住几天。</span>
+  </p>
+
+  <!-- 组件 10 图片 1 -->
+  <section style="margin: 0 16px 10px;border: 1px solid #E8E8E8;">
+    <section style="margin: 0;overflow: hidden;">
+      <span leaf=""><img src="images/01-1.jpg" style="max-width: 100%;display: block;"></span>
+    </section>
+  </section>
+
+  <p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;color: #525252;padding: 0 16px;">
+    <span leaf="">大儿子先接。</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">头三天还像样</span></span>
+    <span leaf="">，儿媳做了红烧肉，大孙子喊爷爷，陈老汉坐在沙发上看电视，布鞋脱在门口，</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">摆得整整齐齐</span></span>
+    <span leaf="">，鞋尖朝着门外。儿媳还给他买了一双新拖鞋，放在门口，说</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">旧鞋先收起来</span></span>
+    <span leaf="">。</span>
+  </p>
+
+  <!-- 组件 4 章节分割线 -->
+  <section style="padding: 0 16px;">
+    <section style="height: 1px;background: #E8E8E8;margin: 64px 0 0;">
+      <span leaf=""><br></span>
+    </section>
+  </section>
+
+  <!-- 第二章 布鞋进了垃圾桶 -->
+  <section style="margin-top: 64px;margin-bottom: 32px;padding: 0 16px;">
+    <p style="font-size: 10px;color: #4A5D52;font-weight: 600;letter-spacing: 4px;margin: 0 0 10px;text-transform: uppercase;">
+      <span leaf="">02 · THE CLOTH SHOES</span>
+    </p>
+    <h3 style="font-family: 'Noto Serif SC', Georgia, 'Times New Roman', serif;font-size: 22px;font-weight: 700;color: #2B2B2B;margin: 0 0 16px;letter-spacing: 0.5px;line-height: 1.4;">
+      <span leaf="">布鞋进了垃圾桶</span>
+    </h3>
+    <section style="width: 40px;height: 2px;background: #4A5D52;">
+      <span leaf=""><br></span>
+    </section>
+  </section>
+
+  <p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;color: #525252;padding: 0 16px;">
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">第10天</span></span>
+    <span leaf="">，</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">饭桌上出了事</span></span>
+    <span leaf="">。儿媳把筷子一放，说孩子没地方写作业，老人夜里起夜，动静大，孩子睡不好，</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">成绩都往下掉</span></span>
+    <span leaf="">，话越说越冲。大孙子低着头吃饭，筷子在碗里搅来搅去，一口也没吃下去。</span>
+  </p>
+  <p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;color: #525252;padding: 0 16px;">
+    <span leaf="">陈老汉没吭声，低头扒饭。大儿子夹了一筷子菜，</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">筷子停在半空</span></span>
+    <span leaf="">，又放下了，</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">一句话也没说</span></span>
+    <span leaf="">，饭桌上</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">只剩碗筷碰碗的声音</span></span>
+    <span leaf="">。儿媳看了一眼大儿子，大儿子还是不说话，端起碗喝了一口汤。</span>
+  </p>
+  <p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;color: #525252;padding: 0 16px;">
+    <span leaf="">那天晚上，儿媳收拾屋子，拎起门口那双布鞋，说这鞋破成这样还留着干啥，扔了。她手一扬，</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">布鞋进了垃圾桶</span></span>
+    <span leaf="">，鞋口那圈</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">蓝布边一闪就不见了</span></span>
+    <span leaf="">。</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">垃圾桶盖子砰的一声合上</span></span>
+    <span leaf="">，屋里一下子安静了，连电视的声音都小了。</span>
+  </p>
+  <p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;color: #525252;padding: 0 16px;">
+    <span leaf="">陈老汉站在门口，</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">脚上只剩一双袜子</span></span>
+    <span leaf="">。他蹲下去想捡，儿媳说</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">别捡了，脏</span></span>
+    <span leaf="">。他的手停在半空，又缩了回来，站起身往里屋走。袜子踩在地板上，凉凉的，他</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">一步一步挪进里屋</span></span>
+    <span leaf="">，坐在床边没动。</span>
+  </p>
+  <p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;color: #525252;padding: 0 16px;">
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">那一夜他没睡着</span></span>
+    <span leaf="">。屋里静得能听见钟摆，一声一声。他</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">摸着空空的脚</span></span>
+    <span leaf="">，心里像被什么东西堵住了，翻来覆去到天亮，眼睛一直睁着。窗外的路灯照进来，照在空空的鞋架上，</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">鞋架上只剩一双拖鞋了</span></span>
+    <span leaf="">。</span>
+  </p>
+  <p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;color: #525252;padding: 0 16px;">
+    <span leaf="">第二天一早，他收拾了一个小包袱，里面</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">就两件换洗衣服</span></span>
+    <span leaf="">。他说，去小儿子家住几天，反正也轮到他了，住满一个月再说，</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">不给老大添堵</span></span>
+    <span leaf="">。他把包袱系紧了，提在手里，</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">出了门也没回头</span></span>
+    <span leaf="">，楼道里的声控灯亮了又灭。</span>
+  </p>
+  <p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;color: #525252;padding: 0 16px;">
+    <span leaf="">小儿子家在城西，房子小，</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">一家三口挤着</span></span>
+    <span leaf="">。儿媳妇一见他提着包袱来，</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">嘴上说欢迎</span></span>
+    <span leaf="">，手上却把沙发上的被子抱进了里屋，</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">腾地方给他打地铺</span></span>
+    <span leaf="">。小孙子从里屋探出头，叫了一声爷爷，又缩了回去，老人应了一声。</span>
+  </p>
+  <p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;color: #525252;padding: 0 16px;">
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">住了三天</span></span>
+    <span leaf="">，小儿子两口子也开始叹气。白天上班，晚上回来，老人坐在阳台上，</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">一坐就是一下午</span></span>
+    <span leaf="">，话也不多，屋里闷得慌，像少了点啥。他</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">每天早上五点就醒</span></span>
+    <span leaf="">，坐在阳台上看天亮，怕吵着家里人起床。</span>
+  </p>
+  <p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;color: #525252;padding: 0 16px;">
+    <span leaf="">小儿子对媳妇说，爸在这儿住着，咱们</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">连个说话的地方都没有</span></span>
+    <span leaf="">。媳妇说，</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">再忍忍，一个月就过去了</span></span>
+    <span leaf="">，熬一熬就到头了，声音压得低低的。这话他听见了，手里的茶杯抖了一下，</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">茶水洒在裤腿上</span></span>
+    <span leaf="">，他也没擦。</span>
+  </p>
+
+  <!-- 组件 10 图片 2 -->
+  <section style="margin: 0 16px 10px;border: 1px solid #E8E8E8;">
+    <section style="margin: 0;overflow: hidden;">
+      <span leaf=""><img src="images/01-2.jpg" style="max-width: 100%;display: block;"></span>
+    </section>
+  </section>
+
+  <p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;color: #525252;padding: 0 16px;">
+    <span leaf="">话从门缝里飘出来，陈老汉</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">听得清清楚楚</span></span>
+    <span leaf="">。他半夜起来，</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">摸黑收拾行李</span></span>
+    <span leaf="">，想回村里的老屋去，</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">一个人住也清净</span></span>
+    <span leaf="">，不用人家为难。包袱还是那个包袱，衣服还是那两件，他一件一件叠好，放进包袱里。</span>
+  </p>
+  <p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;color: #525252;padding: 0 16px;">
+    <span leaf="">老屋在村里，土墙，木门，</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">两年没住人了</span></span>
+    <span leaf="">。他想，回去就回去，一个人也能过，省得给儿女添麻烦，</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">省得看人脸色</span></span>
+    <span leaf="">，省得再搬来搬去。院子里的枣树两年没人管，枝条都垂到墙头了，</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">门锁也生了锈</span></span>
+    <span leaf="">。</span>
+  </p>
+
+  <!-- 组件 4 章节分割线 -->
+  <section style="padding: 0 16px;">
+    <section style="height: 1px;background: #E8E8E8;margin: 64px 0 0;">
+      <span leaf=""><br></span>
+    </section>
+  </section>
+
+  <!-- 第三章 翻出布鞋 -->
+  <section style="margin-top: 64px;margin-bottom: 32px;padding: 0 16px;">
+    <p style="font-size: 10px;color: #4A5D52;font-weight: 600;letter-spacing: 4px;margin: 0 0 10px;text-transform: uppercase;">
+      <span leaf="">03 · FOUND AGAIN</span>
+    </p>
+    <h3 style="font-family: 'Noto Serif SC', Georgia, 'Times New Roman', serif;font-size: 22px;font-weight: 700;color: #2B2B2B;margin: 0 0 16px;letter-spacing: 0.5px;line-height: 1.4;">
+      <span leaf="">翻出布鞋</span>
+    </h3>
+    <section style="width: 40px;height: 2px;background: #4A5D52;">
+      <span leaf=""><br></span>
+    </section>
+  </section>
+
+  <p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;color: #525252;padding: 0 16px;">
+    <span leaf="">他刚走到楼下，</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">大儿子追出来了</span></span>
+    <span leaf="">。一直低头不说话的大儿子，这回</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">跑得气喘吁吁</span></span>
+    <span leaf="">，一把拉住他的胳膊，说爸你等等，先别走。楼道里的声控灯亮了，大儿子三步并作两步，</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">鞋带都跑散了也没管</span></span>
+    <span leaf="">。</span>
+  </p>
+  <p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;color: #525252;padding: 0 16px;">
+    <span leaf="">大儿子说，爸，你别走。他转身跑到楼下的垃圾桶边，弯下腰，</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">翻了半天</span></span>
+    <span leaf="">，</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">翻出了那双布鞋</span></span>
+    <span leaf="">，鞋面上还沾着菜叶和灰。垃圾桶里有菜叶、纸盒，还有一股味，他</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">翻了一遍又一遍</span></span>
+    <span leaf="">，手都脏了。</span>
+  </p>
+  <p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;color: #525252;padding: 0 16px;">
+    <span leaf="">布鞋上沾了菜叶和灰。大儿子用袖子擦了擦，说，这是</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">妈一针一线纳的</span></span>
+    <span leaf="">，不能扔。</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">妈走了，鞋还在，爸就还在，家就还在</span></span>
+    <span leaf="">。他把布鞋抱在怀里，</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">像抱着一件宝贝</span></span>
+    <span leaf="">，鞋口那圈蓝布边还好好的，没破。</span>
+  </p>
+  <p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;color: #525252;padding: 0 16px;">
+    <span leaf="">陈老汉的</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">眼圈红了</span></span>
+    <span leaf="">，嘴唇动了动，没说出话。大儿子把布鞋塞进他怀里，说，跟我回家，</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">咱不轮了</span></span>
+    <span leaf="">，轮来轮去像个啥，爸受这个罪干啥。老爷子拍了拍大儿子的肩膀，父子俩站在楼下，</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">好半天谁也没说话</span></span>
+    <span leaf="">。</span>
+  </p>
+  <p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;color: #525252;padding: 0 16px;">
+    <span leaf="">回到家，儿媳站在门口，低着头。她说，爸，对不起，</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">是我说话没过脑子</span></span>
+    <span leaf="">。鞋我洗干净了，</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">晾在阳台上</span></span>
+    <span leaf="">，您看看，晾干了就能穿。她转身进屋，端出一盆水，又拿来一块布，鞋就是她</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">一双一双洗出来的</span></span>
+    <span leaf="">。</span>
+  </p>
+
+  <!-- 组件 10 图片 3 -->
+  <section style="margin: 0 16px 10px;border: 1px solid #E8E8E8;">
+    <section style="margin: 0;overflow: hidden;">
+      <span leaf=""><img src="images/01-3.jpg" style="max-width: 100%;display: block;"></span>
+    </section>
+  </section>
+
+  <p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;color: #525252;padding: 0 16px;">
+    <span leaf="">阳台上，那双布鞋</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">洗得干干净净</span></span>
+    <span leaf="">，摆在阳光底下，鞋口那圈</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">蓝布边，又露出来了</span></span>
+    <span leaf="">。陈老汉坐在旁边，看了好久，伸手摸了摸鞋面。阳光照在鞋面上，暖暖的，蓝布边被风吹得轻轻动，</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">像老伴在跟他打招呼</span></span>
+    <span leaf="">。</span>
+  </p>
+  <p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;color: #525252;padding: 0 16px;">
+    <span leaf="">大儿子说，爸，</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">以后你就住我这儿</span></span>
+    <span leaf="">，不轮了。一个月一个月地轮，轮来轮去，</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">人都轮凉了</span></span>
+    <span leaf="">。儿女轮流养老，轮的不是日子，是人心。二女儿打来电话，听说这事，也说不轮了，</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">爸愿意住哪儿就住哪儿</span></span>
+    <span leaf="">。</span>
+  </p>
+  <p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;color: #525252;padding: 0 16px;">
+    <span leaf="">陈老汉点点头，</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">穿上那双布鞋</span></span>
+    <span leaf="">，在屋里走了两圈。鞋底踩在地板上，声音轻轻的，稳稳的，</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">像老伴还在身边陪着他</span></span>
+    <span leaf="">，脚步也踏实了。他走到门口，又走回来，坐到沙发上，</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">长长地出了一口气</span></span>
+    <span leaf="">，腰也直了些。</span>
+  </p>
+
+  <!-- 组件 10 图片 4（原文在关注语之后，已按要求移到结尾金句段之前） -->
+  <section style="margin: 0 16px 10px;border: 1px solid #E8E8E8;">
+    <section style="margin: 0;overflow: hidden;">
+      <span leaf=""><img src="images/01-4.jpg" style="max-width: 100%;display: block;"></span>
+    </section>
+  </section>
+
+  <!-- 组件 4 章节分割线 -->
+  <section style="padding: 0 16px;">
+    <section style="height: 1px;background: #E8E8E8;margin: 64px 0 0;">
+      <span leaf=""><br></span>
+    </section>
+  </section>
+
+  <!-- 结语章节 -->
+  <section style="margin-top: 64px;margin-bottom: 32px;padding: 0 16px;">
+    <p style="font-size: 10px;color: #4A5D52;font-weight: 600;letter-spacing: 4px;margin: 0 0 10px;text-transform: uppercase;">
+      <span leaf="">∞ · POSTSCRIPT</span>
+    </p>
+    <h3 style="font-family: 'Noto Serif SC', Georgia, 'Times New Roman', serif;font-size: 22px;font-weight: 700;color: #2B2B2B;margin: 0 0 16px;letter-spacing: 0.5px;line-height: 1.4;">
+      <span leaf="">鞋还在，家就在</span>
+    </h3>
+    <section style="width: 40px;height: 2px;background: #4A5D52;">
+      <span leaf=""><br></span>
+    </section>
+  </section>
+
+  <!-- 组件 11 加粗结论段落（结尾金句 + 收束文字，原文整段保留） -->
+  <p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;font-weight: 600;color: #2B2B2B;padding: 0 16px;">
+    <span leaf="">鞋破了能补，人心凉了，补起来没那么容易。陈老汉这一走，走了十天，回来靠的不是道理，是大儿子弯腰翻垃圾桶的那一下。大儿子把那双布鞋摆在鞋架上面一层，每天进门一眼就能看见它。</span>
+  </p>
+
+  <!-- A 还是 B 提问（整体加粗，原文逐字） -->
+  <p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;font-weight: 600;color: #2B2B2B;padding: 0 16px;">
+    <span leaf="">轮流养老这件事，你站哪边？A：轮流养老公平合理，就该这样，谁也不吃亏；B：轮流养老就是推来推去，不如跟一个儿女定下来。你家老人是怎么养老的？评论区说说。选好了在评论区说说你的理由。</span>
+  </p>
+
+  <!-- 组件 14 END 结尾分割线 -->
+  <section style="padding: 0 16px;">
+    <section style="text-align: center;margin: 48px 0 40px;">
+      <section style="display: flex;align-items: center;justify-content: center;">
+        <span style="height: 1px;width: 48px;background: #E8E8E8;margin-right: 16px;"></span>
+        <span style="font-size: 10px;color: #A3A3A3;letter-spacing: 4px;font-weight: 400;"><span leaf="">END</span></span>
+        <span style="height: 1px;width: 48px;background: #E8E8E8;margin-left: 16px;"></span>
+      </section>
+    </section>
+  </section>
+
+  <!-- 组件 15 尾部关注语（改写版：居中，无作者签名区、无点赞三连） -->
+  <section style="padding: 0 16px 40px;">
+    <p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: center;color: #525252;">
+      <span leaf="">关注本的收藏馆，每天一个老故事。</span>
+    </p>
+  </section>
+
+</section>
+  </div>
+</div>
+<script>
+  function gzhShowToast(msg){
+    var t=document.getElementById('gzhToast');
+    t.textContent=msg;t.classList.add('show');
+    clearTimeout(t._timer);
+    t._timer=setTimeout(function(){t.classList.remove('show');},2800);
+  }
+  function gzhCopy(){
+    var el=document.getElementById('gzh-content');
+    var html=el.innerHTML;
+    var text=el.innerText;
+    var btn=document.getElementById('gzhCopyBtn');
+    var ok=false;
+    var handler=null;
+    var ta=document.createElement('textarea');
+    try{
+      // Write the original HTML directly to avoid browser range serialization
+      // injecting values such as text-align:start into the copied markup.
+      handler=function(e){
+        if(!e.clipboardData)return;
+        e.clipboardData.setData('text/html',html);
+        e.clipboardData.setData('text/plain',text);
+        e.preventDefault();
+      };
+      document.addEventListener('copy',handler,{once:true});
+      ta.value=text;
+      ta.setAttribute('readonly','');
+      ta.style.position='fixed';
+      ta.style.left='-9999px';
+      ta.style.top='0';
+      document.body.appendChild(ta);
+      ta.focus();
+      ta.select();
+      ok=document.execCommand('copy');
+    }catch(e){
+      ok=false;
+    }finally{
+      if(ta.parentNode)ta.parentNode.removeChild(ta);
+      if(handler)document.removeEventListener('copy',handler);
+    }
+    if(ok){
+      gzhShowToast('✅ 已复制！去公众号编辑器按 Ctrl/⌘+V 粘贴即可');
+      var old=btn.textContent;btn.textContent='✅ 已复制';
+      setTimeout(function(){btn.textContent=old;},2200);
+    }else{
+      gzhShowToast('⚠ 浏览器阻止复制，请换 Edge/Chrome 后重试');
+    }
+  }
+</script>
+</body>
+</html>
