@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2026-12-10-05-zen · 公众号排版预览</title>
+<style>
+  body{margin:0;background:#eef0f2;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif;-webkit-text-size-adjust:100%;}
+  .gzh-toolbar{position:fixed;top:0;left:0;right:0;height:54px;background:#ffffff;box-shadow:0 1px 10px rgba(0,0,0,.08);display:flex;align-items:center;justify-content:space-between;padding:0 16px;z-index:99;}
+  .gzh-hint{font-size:13px;color:#6b7280;line-height:1.4;}
+  .gzh-hint b{color:#111827;}
+  .gzh-copy{background:#059669;color:#fff;border:0;border-radius:9px;padding:10px 20px;font-size:14px;font-weight:700;cursor:pointer;box-shadow:0 3px 10px rgba(5,150,105,.28);white-space:nowrap;transition:transform .08s,background .15s;}
+  .gzh-copy:hover{background:#047857;}
+  .gzh-copy:active{transform:translateY(1px);}
+  .gzh-toast{position:fixed;top:66px;left:50%;transform:translateX(-50%);background:#111827;color:#fff;padding:11px 20px;border-radius:10px;font-size:14px;font-weight:600;opacity:0;pointer-events:none;transition:opacity .25s;z-index:100;box-shadow:0 6px 20px rgba(0,0,0,.25);max-width:88vw;text-align:center;}
+  .gzh-toast.show{opacity:1;}
+  .gzh-stage{max-width:700px;margin:78px auto 64px;padding:0 8px;}
+  @media(max-width:520px){.gzh-hint{max-width:150px;}}
+</style>
+</head>
+<body>
+<div class="gzh-toolbar">
+  <span class="gzh-hint">👇 下方是排版效果 · 点右侧 <b>复制</b> 直接粘到公众号</span>
+  <button class="gzh-copy" id="gzhCopyBtn" onclick="gzhCopy()">📋 复制到公众号</button>
+</div>
+<div class="gzh-toast" id="gzhToast"></div>
+<div class="gzh-stage">
+  <div id="gzh-content">
+<section style="max-width: 677px;margin: 0 auto;background: #FFFFFF;font-family: -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;color: #525252;line-height: 1.9;letter-spacing: 0.3px;overflow-x: hidden;">
+
+  <!-- 组件 2 开头引言卡片 -->
+  <section style="margin: 32px 16px 48px;padding: 40px 24px;border-top: 1px solid #E8E8E8;border-bottom: 1px solid #E8E8E8;text-align: center;">
+    <p style="font-family: 'Noto Serif SC', Georgia, 'Times New Roman', serif;font-size: 19px;font-weight: 600;color: #2B2B2B;margin: 0 0 28px;line-height: 1.85;letter-spacing: 0.8px;">
+      <span leaf="">一台14寸的黑白电视，一集《西游记》，能把全村的心拢到一块儿。</span>
+    </p>
+    <p style="font-size: 12px;color: #A3A3A3;margin: 0;letter-spacing: 1.5px;">
+      <span leaf="">—— 本的收藏馆</span>
+    </p>
+  </section>
+
+  <!-- 组件 3 前言导读区域（极简目录） -->
+  <section style="padding: 0 16px 48px;">
+    <p style="font-size: 11px;color: #A3A3A3;margin: 0 0 20px;letter-spacing: 2px;text-transform: uppercase;">
+      <span leaf="">本文脉络</span>
+    </p>
+    <section style="border-top: 1px solid #E8E8E8;">
+      <section style="display: flex;">
+        <section style="flex: 1;padding: 18px 12px 18px 0;border-bottom: 1px solid #E8E8E8;border-right: 1px solid #E8E8E8;margin-right: 16px;">
+          <p style="font-size: 11px;color: #4A5D52;font-weight: 600;margin: 0 0 6px;letter-spacing: 1px;"><span leaf="">01</span></p>
+          <p style="font-size: 13px;color: #2B2B2B;margin: 0;font-weight: 500;line-height: 1.5;"><span leaf="">满屏雪花</span></p>
+        </section>
+        <section style="flex: 1;padding: 18px 12px 18px 0;border-bottom: 1px solid #E8E8E8;border-right: 1px solid #E8E8E8;margin-right: 16px;">
+          <p style="font-size: 11px;color: #4A5D52;font-weight: 600;margin: 0 0 6px;letter-spacing: 1px;"><span leaf="">02</span></p>
+          <p style="font-size: 13px;color: #2B2B2B;margin: 0;font-weight: 500;line-height: 1.5;"><span leaf="">停电那晚</span></p>
+        </section>
+        <section style="flex: 1;padding: 18px 0 18px 0;border-bottom: 1px solid #E8E8E8;">
+          <p style="font-size: 11px;color: #4A5D52;font-weight: 600;margin: 0 0 6px;letter-spacing: 1px;"><span leaf="">03</span></p>
+          <p style="font-size: 13px;color: #2B2B2B;margin: 0;font-weight: 500;line-height: 1.5;"><span leaf="">那个夏天</span></p>
+        </section>
+      </section>
+    </section>
+  </section>
+
+  <!-- 组件 4 章节分割线 -->
+  <section style="padding: 0 16px;">
+    <section style="height: 1px;background: #E8E8E8;margin: 64px 0 0;">
+      <span leaf=""><br></span>
+    </section>
+  </section>
+
+  <!-- 第一章 满屏雪花 -->
+  <section style="margin-top: 64px;margin-bottom: 32px;padding: 0 16px;">
+    <p style="font-size: 10px;color: #4A5D52;font-weight: 600;letter-spacing: 4px;margin: 0 0 10px;text-transform: uppercase;">
+      <span leaf="">01 · SNOWY SCREEN</span>
+    </p>
+    <h3 style="font-family: 'Noto Serif SC', Georgia, 'Times New Roman', serif;font-size: 22px;font-weight: 700;color: #2B2B2B;margin: 0 0 16px;letter-spacing: 0.5px;line-height: 1.4;">
+      <span leaf="">满屏雪花</span>
+    </h3>
+    <section style="width: 40px;height: 2px;background: #4A5D52;">
+      <span leaf=""><br></span>
+    </section>
+  </section>
+
+  <p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;color: #525252;padding: 0 16px;">
+    <span leaf="">你还记得村里那台黑白电视吗？1986年夏天，村支书家买回一台</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">14寸的黑白电视</span></span>
+    <span leaf="">，摆在院子中间。从那天起，全村人搬着小板凳，围着它看完了整部《西游记》，</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">一集都没落下</span></span>
+    <span leaf="">。</span>
+  </p>
+  <p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;color: #525252;padding: 0 16px;">
+    <span leaf="">电视放在一张八仙桌上，电线从屋里拉出来，绕过窗台，插在院墙边的插座上。天线是</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">一根竹竿</span></span>
+    <span leaf="">，顶上绑着两根铁丝，立在房顶上，风一吹就晃，晃一下画面就花一下。村里人说，这根竹竿就是</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">全村的宝贝</span></span>
+    <span leaf="">。</span>
+  </p>
+  <p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;color: #525252;padding: 0 16px;">
+    <span leaf="">每天</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">天一擦黑</span></span>
+    <span leaf="">，院子里就热闹起来。大人搬小板凳，孩子抱着搪瓷碗，碗里装着凉开水，边喝边往前挤。供销社的</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">冰棍五分钱一根</span></span>
+    <span leaf="">，买得起的孩子舔一口，舍不得一口吃完，含在嘴里慢慢化。</span>
+  </p>
+
+  <!-- 组件 10 图片 1 -->
+  <section style="margin: 0 16px 10px;border: 1px solid #E8E8E8;">
+    <section style="margin: 0;overflow: hidden;">
+      <span leaf=""><img src="images/05-1.jpg" style="max-width: 100%;display: block;"></span>
+    </section>
+  </section>
+
+  <p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;color: #525252;padding: 0 16px;">
+    <span leaf="">支书媳妇在门口摆了两条长凳，谁来得早谁坐前面。</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">孩子们抢前排</span></span>
+    <span leaf="">，坐在地上，仰着脖子，眼睛盯着那个小小的屏幕，</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">一眨不眨</span></span>
+    <span leaf="">。蝉在院墙外的老槐树上叫，一声接一声，叫得人心里发痒。</span>
+  </p>
+  <p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;color: #525252;padding: 0 16px;">
+    <span leaf="">可那台电视脾气不小。信号一差，屏幕上</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">全是雪花点</span></span>
+    <span leaf="">，沙沙地响，孙悟空的脸一会儿清楚一会儿糊。孩子们急得直跺脚，有的大声喊：“花了！又花了！”老人们说，这电视</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">专挑关键时候花</span></span>
+    <span leaf="">。</span>
+  </p>
+  <p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;color: #525252;padding: 0 16px;">
+    <span leaf="">大人就</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">轮流上房顶调天线</span></span>
+    <span leaf="">。支书的儿子爬上梯子，扶着竹竿，往左转一点，院子里有人喊：“好了好了，别动！”过一会儿画面又花了，房顶上的人再转一下，胳膊都酸了，</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">汗顺着脖子往下淌</span></span>
+    <span leaf="">。</span>
+  </p>
+
+  <!-- 组件 10 图片 2 -->
+  <section style="margin: 0 16px 10px;border: 1px solid #E8E8E8;">
+    <section style="margin: 0;overflow: hidden;">
+      <span leaf=""><img src="images/05-2.jpg" style="max-width: 100%;display: block;"></span>
+    </section>
+  </section>
+
+  <p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;color: #525252;padding: 0 16px;">
+    <span leaf="">有一回</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">调了半天还是花</span></span>
+    <span leaf="">，支书急了，站在院子里冲房顶喊：“你倒是转啊，往右，往右一点！”房顶上的人喊回来：“再往右就掉下去了！”院子里的人笑成一片，</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">笑声把蝉叫都盖过去了</span></span>
+    <span leaf="">。</span>
+  </p>
+  <p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;color: #525252;padding: 0 16px;">
+    <span leaf="">雪花闹得凶的那天，演到</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">孙悟空大闹天宫</span></span>
+    <span leaf="">，屏幕白花花一片，什么也看不清。几个小点的娃抹着眼泪说看不见猴哥了，大的孩子把他们往怀里搂了搂，说别急，马上就好，猴哥一会儿就出来了。</span>
+  </p>
+  <p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;color: #525252;padding: 0 16px;">
+    <span leaf="">支书蹲在电视旁边，拿手</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">拍了拍机壳</span></span>
+    <span leaf="">，画面闪了两下，清楚了一会儿。他说：“这电视就跟人一样，得哄着。”大家又笑了，笑完继续盯着屏幕，</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">谁也没挪地方</span></span>
+    <span leaf="">，板凳上的人坐得稳稳的。</span>
+  </p>
+
+  <!-- 组件 4 章节分割线 -->
+  <section style="padding: 0 16px;">
+    <section style="height: 1px;background: #E8E8E8;margin: 64px 0 0;">
+      <span leaf=""><br></span>
+    </section>
+  </section>
+
+  <!-- 第二章 停电那晚 -->
+  <section style="margin-top: 64px;margin-bottom: 32px;padding: 0 16px;">
+    <p style="font-size: 10px;color: #4A5D52;font-weight: 600;letter-spacing: 4px;margin: 0 0 10px;text-transform: uppercase;">
+      <span leaf="">02 · THE BLACKOUT</span>
+    </p>
+    <h3 style="font-family: 'Noto Serif SC', Georgia, 'Times New Roman', serif;font-size: 22px;font-weight: 700;color: #2B2B2B;margin: 0 0 16px;letter-spacing: 0.5px;line-height: 1.4;">
+      <span leaf="">停电那晚</span>
+    </h3>
+    <section style="width: 40px;height: 2px;background: #4A5D52;">
+      <span leaf=""><br></span>
+    </section>
+  </section>
+
+  <p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;color: #525252;padding: 0 16px;">
+    <span leaf="">真正的麻烦在</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">三打白骨精那天晚上</span></span>
+    <span leaf="">。那集全村人都</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">等了一个星期</span></span>
+    <span leaf="">，孩子们白天就商量好了，晚上谁也不许抢前排的石头，谁抢就罚他明天一天不许来，还要把自家的小板凳让给别人坐。</span>
+  </p>
+  <p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;color: #525252;padding: 0 16px;">
+    <span leaf="">天刚黑，院子里</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">坐了几十号人</span></span>
+    <span leaf="">，小板凳摆了三排，后面还站着一圈。支书刚把电视打开，屋里的灯</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">闪了两下，灭了</span></span>
+    <span leaf="">。院子里一下子黑了，只剩下天上的星星，和墙角那盏没点着的煤油灯。</span>
+  </p>
+  <p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;color: #525252;padding: 0 16px;">
+    <span leaf="">有人喊：“停电了！”孩子们愣住了，大人面面相觑。有人站起来说：“回家吧，明天再说。”有人舍不得走，坐在板凳上不动，</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">眼睛还盯着黑了的屏幕</span></span>
+    <span leaf="">，盼着电能再回来，</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">谁也不想错过这一集</span></span>
+    <span leaf="">。</span>
+  </p>
+  <p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;color: #525252;padding: 0 16px;">
+    <span leaf="">支书站在八仙桌边上，手扶着电视机，不说话。电是全村都停了，供电所说</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">线路烧了</span></span>
+    <span leaf="">，</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">得明天才能修好</span></span>
+    <span leaf="">。电视黑着屏，院子里只剩下蝉叫，一声比一声长，听得人心慌，板凳上的人你看我，我看你。</span>
+  </p>
+  <p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;color: #525252;padding: 0 16px;">
+    <span leaf="">就在这时候，老张头站起来了。老张头是村里</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">出了名的抠门</span></span>
+    <span leaf="">，买一根葱都要跟人讲半天价，平时谁家借他一把锄头，他都得记在小本子上，等人还回来才划掉，</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">少一根钉子他都记得</span></span>
+    <span leaf="">。</span>
+  </p>
+  <p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;color: #525252;padding: 0 16px;">
+    <span leaf="">他一声不吭，转身回家，过了一会儿，</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">搬出一个蓄电池</span></span>
+    <span leaf="">，还拎着两根电线。他把电线接上，电视屏幕“滋”的一声，亮了。院子里几十号人，</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">全都叫了起来</span></span>
+    <span leaf="">，孩子们拍着手跳，大人也跟着松了一口气。</span>
+  </p>
+  <p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;color: #525252;padding: 0 16px;">
+    <span leaf="">原来那蓄电池是他</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">攒了半年钱买的</span></span>
+    <span leaf="">，本来留着给家里那盏灯用的。他摆摆手说：“看吧，看完再走。”自己蹲到墙角，点了一根烟，</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">烟头在黑地里一明一暗</span></span>
+    <span leaf="">，半天没说一句话，好像刚才什么事都没发生过。</span>
+  </p>
+
+  <!-- 组件 10 图片 3 -->
+  <section style="margin: 0 16px 10px;border: 1px solid #E8E8E8;">
+    <section style="margin: 0;overflow: hidden;">
+      <span leaf=""><img src="images/05-3.jpg" style="max-width: 100%;display: block;"></span>
+    </section>
+  </section>
+
+  <p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;color: #525252;padding: 0 16px;">
+    <span leaf="">那天晚上，</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">白骨精现了三次原形</span></span>
+    <span leaf="">，孙悟空三棒子打下去，院子里的人</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">跟着喊了三声好</span></span>
+    <span leaf="">。孩子们看得忘了眨眼，大人也忘了天热，蒲扇都停在手里没摇，蚊子叮了也没人管，胳膊上起了包也没人挠。</span>
+  </p>
+
+  <!-- 组件 4 章节分割线 -->
+  <section style="padding: 0 16px;">
+    <section style="height: 1px;background: #E8E8E8;margin: 64px 0 0;">
+      <span leaf=""><br></span>
+    </section>
+  </section>
+
+  <!-- 第三章 那个夏天 -->
+  <section style="margin-top: 64px;margin-bottom: 32px;padding: 0 16px;">
+    <p style="font-size: 10px;color: #4A5D52;font-weight: 600;letter-spacing: 4px;margin: 0 0 10px;text-transform: uppercase;">
+      <span leaf="">03 · THAT SUMMER</span>
+    </p>
+    <h3 style="font-family: 'Noto Serif SC', Georgia, 'Times New Roman', serif;font-size: 22px;font-weight: 700;color: #2B2B2B;margin: 0 0 16px;letter-spacing: 0.5px;line-height: 1.4;">
+      <span leaf="">那个夏天</span>
+    </h3>
+    <section style="width: 40px;height: 2px;background: #4A5D52;">
+      <span leaf=""><br></span>
+    </section>
+  </section>
+
+  <p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;color: #525252;padding: 0 16px;">
+    <span leaf="">散场的时候</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">快十一点了</span></span>
+    <span leaf="">，老张头把蓄电池搬回家，电线一圈一圈绕好。支书追上去说改天请他喝酒，他摆摆手说不用，径直走了，背影瘦瘦的，消失在胡同口，</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">再也没回头</span></span>
+    <span leaf="">，脚步声在胡同里越走越远。</span>
+  </p>
+  <p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;color: #525252;padding: 0 16px;">
+    <span leaf="">那个夏天过去后，电视还是</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">村里唯一的电视</span></span>
+    <span leaf="">。又过了几年，家家户户都有了彩电，支书家那台黑白电视，画面越来越暗，后来干脆开不了机了，只能摆在那里，</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">蒙上一层灰</span></span>
+    <span leaf="">，没人再去动它。</span>
+  </p>
+  <p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;color: #525252;padding: 0 16px;">
+    <span leaf="">支书</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">没舍得扔</span></span>
+    <span leaf="">，把它擦干净，摆在堂屋的柜子上，上面盖了一块花布。逢年过节家里来人，他指着那台电视说：“这就是</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">咱们村那台老电视</span></span>
+    <span leaf="">，当年全村人就围着它看《西游记》，一集都没落下。”</span>
+  </p>
+
+  <!-- 组件 10 图片 4 -->
+  <section style="margin: 0 16px 10px;border: 1px solid #E8E8E8;">
+    <section style="margin: 0;overflow: hidden;">
+      <span leaf=""><img src="images/05-4.jpg" style="max-width: 100%;display: block;"></span>
+    </section>
+  </section>
+
+  <p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;color: #525252;padding: 0 16px;">
+    <span leaf="">现在村里人家的电视</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">都换成大屏的了</span></span>
+    <span leaf="">，手机上也能看《西游记》。可每到夏天，村里人还念叨那个夏天：院子里几十号人，一台14寸的黑白电视，一集《西游记》，</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">能把全村的心拢到一块儿</span></span>
+    <span leaf="">，谁也不想先走。</span>
+  </p>
+
+  <!-- 组件 4 章节分割线 -->
+  <section style="padding: 0 16px;">
+    <section style="height: 1px;background: #E8E8E8;margin: 64px 0 0;">
+      <span leaf=""><br></span>
+    </section>
+  </section>
+
+  <!-- 结语章节 -->
+  <section style="margin-top: 64px;margin-bottom: 32px;padding: 0 16px;">
+    <p style="font-size: 10px;color: #4A5D52;font-weight: 600;letter-spacing: 4px;margin: 0 0 10px;text-transform: uppercase;">
+      <span leaf="">∞ · POSTSCRIPT</span>
+    </p>
+    <h3 style="font-family: 'Noto Serif SC', Georgia, 'Times New Roman', serif;font-size: 22px;font-weight: 700;color: #2B2B2B;margin: 0 0 16px;letter-spacing: 0.5px;line-height: 1.4;">
+      <span leaf="">那个夏天还在</span>
+    </h3>
+    <section style="width: 40px;height: 2px;background: #4A5D52;">
+      <span leaf=""><br></span>
+    </section>
+  </section>
+
+  <!-- 组件 11 加粗结论段落（结尾金句） -->
+  <p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;font-weight: 600;color: #2B2B2B;padding: 0 16px;">
+    <span leaf="">电视早就坏了，那个夏天，还亮在村里人心里。</span>
+  </p>
+
+  <!-- 回忆提问（整体加粗） -->
+  <p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;font-weight: 600;color: #2B2B2B;padding: 0 16px;">
+    <span leaf="">你当年是搬着小板凳看电视，还是趴在别人家窗户上看的？评论区说说。</span>
+  </p>
+
+  <!-- 组件 14 END 结尾分割线 -->
+  <section style="padding: 0 16px;">
+    <section style="text-align: center;margin: 48px 0 40px;">
+      <section style="display: flex;align-items: center;justify-content: center;">
+        <span style="height: 1px;width: 48px;background: #E8E8E8;margin-right: 16px;"></span>
+        <span style="font-size: 10px;color: #A3A3A3;letter-spacing: 4px;font-weight: 400;"><span leaf="">END</span></span>
+        <span style="height: 1px;width: 48px;background: #E8E8E8;margin-left: 16px;"></span>
+      </section>
+    </section>
+  </section>
+
+  <!-- 组件 15 尾部关注语（居中） -->
+  <section style="padding: 0 16px 40px;">
+    <p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: center;color: #525252;">
+      <span leaf="">关注本的收藏馆，每天一个老故事。</span>
+    </p>
+  </section>
+
+</section>
+  </div>
+</div>
+<script>
+  function gzhShowToast(msg){
+    var t=document.getElementById('gzhToast');
+    t.textContent=msg;t.classList.add('show');
+    clearTimeout(t._timer);
+    t._timer=setTimeout(function(){t.classList.remove('show');},2800);
+  }
+  function gzhCopy(){
+    var el=document.getElementById('gzh-content');
+    var html=el.innerHTML;
+    var text=el.innerText;
+    var btn=document.getElementById('gzhCopyBtn');
+    var ok=false;
+    var handler=null;
+    var ta=document.createElement('textarea');
+    try{
+      // Write the original HTML directly to avoid browser range serialization
+      // injecting values such as text-align:start into the copied markup.
+      handler=function(e){
+        if(!e.clipboardData)return;
+        e.clipboardData.setData('text/html',html);
+        e.clipboardData.setData('text/plain',text);
+        e.preventDefault();
+      };
+      document.addEventListener('copy',handler,{once:true});
+      ta.value=text;
+      ta.setAttribute('readonly','');
+      ta.style.position='fixed';
+      ta.style.left='-9999px';
+      ta.style.top='0';
+      document.body.appendChild(ta);
+      ta.focus();
+      ta.select();
+      ok=document.execCommand('copy');
+    }catch(e){
+      ok=false;
+    }finally{
+      if(ta.parentNode)ta.parentNode.removeChild(ta);
+      if(handler)document.removeEventListener('copy',handler);
+    }
+    if(ok){
+      gzhShowToast('✅ 已复制！去公众号编辑器按 Ctrl/⌘+V 粘贴即可');
+      var old=btn.textContent;btn.textContent='✅ 已复制';
+      setTimeout(function(){btn.textContent=old;},2200);
+    }else{
+      gzhShowToast('⚠ 浏览器阻止复制，请换 Edge/Chrome 后重试');
+    }
+  }
+</script>
+</body>
+</html>
