@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2026-12-11-05-zen · 公众号排版预览</title>
+<style>
+  body{margin:0;background:#eef0f2;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif;-webkit-text-size-adjust:100%;}
+  .gzh-toolbar{position:fixed;top:0;left:0;right:0;height:54px;background:#ffffff;box-shadow:0 1px 10px rgba(0,0,0,.08);display:flex;align-items:center;justify-content:space-between;padding:0 16px;z-index:99;}
+  .gzh-hint{font-size:13px;color:#6b7280;line-height:1.4;}
+  .gzh-hint b{color:#111827;}
+  .gzh-copy{background:#059669;color:#fff;border:0;border-radius:9px;padding:10px 20px;font-size:14px;font-weight:700;cursor:pointer;box-shadow:0 3px 10px rgba(5,150,105,.28);white-space:nowrap;transition:transform .08s,background .15s;}
+  .gzh-copy:hover{background:#047857;}
+  .gzh-copy:active{transform:translateY(1px);}
+  .gzh-toast{position:fixed;top:66px;left:50%;transform:translateX(-50%);background:#111827;color:#fff;padding:11px 20px;border-radius:10px;font-size:14px;font-weight:600;opacity:0;pointer-events:none;transition:opacity .25s;z-index:100;box-shadow:0 6px 20px rgba(0,0,0,.25);max-width:88vw;text-align:center;}
+  .gzh-toast.show{opacity:1;}
+  .gzh-stage{max-width:700px;margin:78px auto 64px;padding:0 8px;}
+  @media(max-width:520px){.gzh-hint{max-width:150px;}}
+</style>
+</head>
+<body>
+<div class="gzh-toolbar">
+  <span class="gzh-hint">👇 下方是排版效果 · 点右侧 <b>复制</b> 直接粘到公众号</span>
+  <button class="gzh-copy" id="gzhCopyBtn" onclick="gzhCopy()">📋 复制到公众号</button>
+</div>
+<div class="gzh-toast" id="gzhToast"></div>
+<div class="gzh-stage">
+  <div id="gzh-content">
+<section style="max-width: 677px;margin: 0 auto;background: #FFFFFF;font-family: -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;color: #525252;line-height: 1.9;letter-spacing: 0.3px;overflow-x: hidden;">
+
+  <!-- 组件 2 开头引言卡片 -->
+  <section style="margin: 32px 16px 48px;padding: 40px 24px;border-top: 1px solid #E8E8E8;border-bottom: 1px solid #E8E8E8;text-align: center;">
+    <p style="font-family: 'Noto Serif SC', Georgia, 'Times New Roman', serif;font-size: 19px;font-weight: 600;color: #2B2B2B;margin: 0 0 28px;line-height: 1.85;letter-spacing: 0.8px;">
+      <span leaf="">针脚还在，线轴还在，布头还在，</span><span leaf="">我妈的手艺，就藏在这些物件里，丢不了。</span>
+    </p>
+    <p style="font-size: 12px;color: #A3A3A3;margin: 0;letter-spacing: 1.5px;">
+      <span leaf="">—— 本的收藏馆</span>
+    </p>
+  </section>
+
+
+  <!-- 组件 3 前言导读区域（极简目录） -->
+  <section style="padding: 0 16px 48px;">
+    <p style="font-size: 11px;color: #A3A3A3;margin: 0 0 20px;letter-spacing: 2px;text-transform: uppercase;">
+      <span leaf="">本文脉络</span>
+    </p>
+    <section style="border-top: 1px solid #E8E8E8;">
+      <section style="display: flex;">
+
+        <section style="flex: 1;padding: 18px 12px 18px 0;border-bottom: 1px solid #E8E8E8;border-right: 1px solid #E8E8E8;margin-right: 16px;">
+          <p style="font-size: 11px;color: #4A5D52;font-weight: 600;margin: 0 0 6px;letter-spacing: 1px;"><span leaf="">01</span></p>
+          <p style="font-size: 13px;color: #2B2B2B;margin: 0;font-weight: 500;line-height: 1.5;"><span leaf="">陪嫁缝纫机</span></p>
+        </section>
+        <section style="flex: 1;padding: 18px 12px 18px 0;border-bottom: 1px solid #E8E8E8;border-right: 1px solid #E8E8E8;margin-right: 16px;">
+          <p style="font-size: 11px;color: #4A5D52;font-weight: 600;margin: 0 0 6px;letter-spacing: 1px;"><span leaf="">02</span></p>
+          <p style="font-size: 13px;color: #2B2B2B;margin: 0;font-weight: 500;line-height: 1.5;"><span leaf="">连夜赶新衣</span></p>
+        </section>
+        <section style="flex: 1;padding: 18px 0 18px 0;border-bottom: 1px solid #E8E8E8;">
+          <p style="font-size: 11px;color: #4A5D52;font-weight: 600;margin: 0 0 6px;letter-spacing: 1px;"><span leaf="">03</span></p>
+          <p style="font-size: 13px;color: #2B2B2B;margin: 0;font-weight: 500;line-height: 1.5;"><span leaf="">传下去</span></p>
+        </section>
+      </section>
+    </section>
+  </section>
+
+  <!-- 组件 4 章节分割线 -->
+  <section style="padding: 0 16px;">
+    <section style="height: 1px;background: #E8E8E8;margin: 64px 0 0;">
+      <span leaf=""><br></span>
+    </section>
+  </section>
+
+  <!-- 章节 01 -->
+  <section style="margin-top: 64px;margin-bottom: 32px;padding: 0 16px;">
+    <p style="font-size: 10px;color: #4A5D52;font-weight: 600;letter-spacing: 4px;margin: 0 0 10px;text-transform: uppercase;">
+      <span leaf="">01 · THE MACHINE</span>
+    </p>
+    <h3 style="font-family: 'Noto Serif SC', Georgia, 'Times New Roman', serif;font-size: 22px;font-weight: 700;color: #2B2B2B;margin: 0 0 16px;letter-spacing: 0.5px;line-height: 1.4;">
+      <span leaf="">陪嫁的缝纫机</span>
+    </h3>
+    <section style="width: 40px;height: 2px;background: #4A5D52;">
+      <span leaf=""><br></span>
+    </section>
+  </section>
+
+<p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;color: #525252;padding: 0 16px;">
+    <span leaf="">你家那台缝纫机，现在还在吗？我家那台还在，放在阳台角落里。黑漆的机身，</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">上海牌</span></span>
+    <span leaf="">，1968年我妈出嫁时</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">陪嫁过来的</span></span>
+    <span leaf="">，</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">踩了40年</span></span>
+    <span leaf="">，机头上的漆磨掉了一大块，露出底下的铁皮。</span>
+  </p>
+<p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;color: #525252;padding: 0 16px;">
+    <span leaf="">那台缝纫机</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">一踩就响</span></span>
+    <span leaf="">，咯吱，咯吱，脚底下的踏板一上一下，机针跟着上下飞。我妈坐在小板凳上，腰挺得直直的，眼睛盯着针脚，手推着布往前走，一条线走下来，</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">又直又匀</span></span>
+    <span leaf="">，像用尺子量过。</span>
+  </p>
+  <!-- 组件 10 图片 -->
+  <section style="margin: 0 16px 10px;border: 1px solid #E8E8E8;">
+    <section style="margin: 0;overflow: hidden;">
+      <span leaf=""><img src="images/05-1.jpg" style="max-width: 100%;display: block;"></span>
+    </section>
+  </section>
+
+<p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;color: #525252;padding: 0 16px;">
+    <span leaf="">机头旁边有个小抽屉，</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">分成三格</span></span>
+    <span leaf="">：一格放线轴，红的、蓝的、白的，缠得满满当当；一格放针，细针粗针分开放，</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">针尖一律朝里</span></span>
+    <span leaf="">；一格放布头，碎花布、格子布、蓝布头，</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">攒着给孩子们打补丁</span></span>
+    <span leaf="">。</span>
+  </p>
+<p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;color: #525252;padding: 0 16px;">
+    <span leaf="">我妈的手快，眼睛也尖。白天她下地干活，晚上点上煤油灯，坐在缝纫机前踩到半夜。邻居家谁家孩子裤子磨破了，拿到我家来，她顺手就给补了，</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">不要钱</span></span>
+    <span leaf="">，只说一句：</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">举手的事</span></span>
+    <span leaf="">。她补得仔细，</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">针脚藏在布纹里</span></span>
+    <span leaf="">，不仔细看看不出来。</span>
+  </p>
+  <!-- 组件 4 章节分割线 -->
+  <section style="padding: 0 16px;">
+    <section style="height: 1px;background: #E8E8E8;margin: 64px 0 0;">
+      <span leaf=""><br></span>
+    </section>
+  </section>
+
+  <!-- 章节 02 -->
+  <section style="margin-top: 64px;margin-bottom: 32px;padding: 0 16px;">
+    <p style="font-size: 10px;color: #4A5D52;font-weight: 600;letter-spacing: 4px;margin: 0 0 10px;text-transform: uppercase;">
+      <span leaf="">02 · NEW CLOTHES</span>
+    </p>
+    <h3 style="font-family: 'Noto Serif SC', Georgia, 'Times New Roman', serif;font-size: 22px;font-weight: 700;color: #2B2B2B;margin: 0 0 16px;letter-spacing: 0.5px;line-height: 1.4;">
+      <span leaf="">连夜赶新衣</span>
+    </h3>
+    <section style="width: 40px;height: 2px;background: #4A5D52;">
+      <span leaf=""><br></span>
+    </section>
+  </section>
+
+<p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;color: #525252;padding: 0 16px;">
+    <span leaf="">每年过年前，我妈都要</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">给全家人做新衣</span></span>
+    <span leaf="">。布是攒了几个月的</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">布票换来的</span></span>
+    <span leaf="">，藏青色的卡其布，给我爸做中山装；碎花布，给我和妹妹做棉袄；剩下的边角料，拼一拼，给小弟做一件背心。</span>
+  </p>
+<p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;color: #525252;padding: 0 16px;">
+    <span leaf="">量尺寸的时候，我妈</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">嘴里咬着皮尺</span></span>
+    <span leaf="">，手在我们身上比划。袖子多长，腰围多宽，她在布上画一道粉笔印，剪刀咔嚓一剪，布就下了。做出来的衣服，穿在身上合身，袖口、领口都</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">熨得平平整整</span></span>
+    <span leaf="">。</span>
+  </p>
+<p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;color: #525252;padding: 0 16px;">
+    <span leaf="">我上小学那年，我妈用帆布给我做了一个书包。深蓝色的布面，两根背带缝得结结实实，盖子上还</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">绣了一颗红五星</span></span>
+    <span leaf="">。我背着它去学校，班里三十多个孩子，就我的书包是家里做的，</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">一背就是六年</span></span>
+    <span leaf="">。</span>
+  </p>
+<p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;color: #525252;padding: 0 16px;">
+    <span leaf="">裤子磨破了，我妈不扔。膝盖上打一块补丁，补丁上再打一块补丁，补来补去，整条裤子前襟全是补丁，像一块块拼起来的布。</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">补丁摞补丁</span></span>
+    <span leaf="">，照样能穿出门。穿出去，没人笑话，反倒有人问：</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">你妈手真巧</span></span>
+    <span leaf="">。</span>
+  </p>
+<p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;color: #525252;padding: 0 16px;">
+    <span leaf="">家里最穷那年，是</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">1978年</span></span>
+    <span leaf="">。腊月二十八，我爸在外头打零工还没回来，家里只剩</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">三尺布票</span></span>
+    <span leaf="">。这三尺布票，是我妈</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">攒了三个月</span></span>
+    <span leaf="">，舍不得用，就等着过年。她把布摊在炕上，量了又量，算了又算，决定给我们三个孩子一人做一件新衣。</span>
+  </p>
+<p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;color: #525252;padding: 0 16px;">
+    <span leaf="">那天夜里，煤油灯一直</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">亮到天亮</span></span>
+    <span leaf="">。我妈踩着缝纫机，针断了一根，又换一根，</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">手指被针扎了三回</span></span>
+    <span leaf="">，她把手指放在嘴里吮一吮，继续踩。咯吱咯吱的声音，在半夜的屋子里一声接一声。</span>
+  </p>
+  <!-- 组件 10 图片 -->
+  <section style="margin: 0 16px 10px;border: 1px solid #E8E8E8;">
+    <section style="margin: 0;overflow: hidden;">
+      <span leaf=""><img src="images/05-2.jpg" style="max-width: 100%;display: block;"></span>
+    </section>
+  </section>
+
+<p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;color: #525252;padding: 0 16px;">
+    <span leaf="">天亮的时候，</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">三件新衣叠得整整齐齐</span></span>
+    <span leaf="">，放在炕头上。我妈自己身上穿的，还是那件</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">穿了五年的旧袄</span></span>
+    <span leaf="">，袖口磨出了毛边，领口磨得发亮，棉花结成了一块一块，胳膊肘那儿还打了一个补丁。</span>
+  </p>
+<p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;color: #525252;padding: 0 16px;">
+    <span leaf="">大年初一早上，我们三个穿着新衣出门拜年，村里人见了都说：这家人孩子</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">穿得齐整</span></span>
+    <span leaf="">。我妈站在门口，拢了拢旧袄的领口，嘴角往上一弯，</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">什么都没说</span></span>
+    <span leaf="">。她看着我们走远，才回屋把灯吹了。</span>
+  </p>
+<p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;color: #525252;padding: 0 16px;">
+    <span leaf="">我结婚那年，我妈把嫂子的嫁衣拿出来改。嫂子个子比我妈矮，嫁衣腰身太肥，我妈拆了腰线，</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">往里收了两寸</span></span>
+    <span leaf="">，又</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">换了一对盘扣</span></span>
+    <span leaf="">，一针一针缝得密密的。改完试穿，腰身正好，嫂子在镜子前转了一圈，脸都红了。</span>
+  </p>
+<p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;color: #525252;padding: 0 16px;">
+    <span leaf="">改嫁衣那天，我妈坐在缝纫机前，踩得比平时慢。机针一下一下落下去，她忽然说了一句：你嫂子进门那天，</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">跟我当年一样</span></span>
+    <span leaf="">，也是穿着新衣裳，脚上是一双红布鞋。我妈说这话的时候，眼睛看着窗外，</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">手里的活没停</span></span>
+    <span leaf="">。</span>
+  </p>
+  <!-- 组件 10 图片 -->
+  <section style="margin: 0 16px 10px;border: 1px solid #E8E8E8;">
+    <section style="margin: 0;overflow: hidden;">
+      <span leaf=""><img src="images/05-3.jpg" style="max-width: 100%;display: block;"></span>
+    </section>
+  </section>
+
+  <!-- 组件 4 章节分割线 -->
+  <section style="padding: 0 16px;">
+    <section style="height: 1px;background: #E8E8E8;margin: 64px 0 0;">
+      <span leaf=""><br></span>
+    </section>
+  </section>
+
+  <!-- 章节 03 -->
+  <section style="margin-top: 64px;margin-bottom: 32px;padding: 0 16px;">
+    <p style="font-size: 10px;color: #4A5D52;font-weight: 600;letter-spacing: 4px;margin: 0 0 10px;text-transform: uppercase;">
+      <span leaf="">03 · ON THE BALCONY</span>
+    </p>
+    <h3 style="font-family: 'Noto Serif SC', Georgia, 'Times New Roman', serif;font-size: 22px;font-weight: 700;color: #2B2B2B;margin: 0 0 16px;letter-spacing: 0.5px;line-height: 1.4;">
+      <span leaf="">阳台上的老机器</span>
+    </h3>
+    <section style="width: 40px;height: 2px;background: #4A5D52;">
+      <span leaf=""><br></span>
+    </section>
+  </section>
+
+<p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;color: #525252;padding: 0 16px;">
+    <span leaf="">1998年，我们家</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">搬进了新房</span></span>
+    <span leaf="">。搬家那天，我爸站在院子里，看着那台旧缝纫机，说：这东西占地方，漆掉了，皮带也松了，踩起来打滑，</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">卖给收废品的</span></span>
+    <span leaf="">，还能换两斤鸡蛋。我妈正在收拾箱子，头也没抬。</span>
+  </p>
+<p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;color: #525252;padding: 0 16px;">
+    <span leaf="">我妈说：</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">卖什么卖</span></span>
+    <span leaf="">。这台缝纫机踩了三十年，给全家人做过多少件衣裳，你数过没有？新房再大，也得</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">给它留个地方</span></span>
+    <span leaf="">。我爸张了张嘴，没再说话，弯腰把缝纫机抬上了板车，绳子捆了两道，生怕路上颠坏了。</span>
+  </p>
+<p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;color: #525252;padding: 0 16px;">
+    <span leaf="">搬进新房后，缝纫机放在储藏间的角落里，上面</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">盖了一块旧床单</span></span>
+    <span leaf="">。我妈偶尔还会掀开床单，踩上几脚，给孙子改改裤脚，给孙女缝缝书包带。皮带松了，她就自己动手紧一紧，踩着踩着，她就停下来，摸一摸机头，</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">像跟老朋友打招呼</span></span>
+    <span leaf="">。</span>
+  </p>
+<p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;color: #525252;padding: 0 16px;">
+    <span leaf="">去年冬天，</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">我妈走了</span></span>
+    <span leaf="">。收拾老屋的时候，我掀开那块旧床单，缝纫机还在，机头上落了一层灰，抽屉里的线轴还是红的蓝的白的，针还是针尖朝里，布头还是那些碎花布和格子布。小抽屉拉开，线还是缠得满满的，</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">一根都没少</span></span>
+    <span leaf="">。</span>
+  </p>
+  <!-- 组件 10 图片 -->
+  <section style="margin: 0 16px 10px;border: 1px solid #E8E8E8;">
+    <section style="margin: 0;overflow: hidden;">
+      <span leaf=""><img src="images/05-4.jpg" style="max-width: 100%;display: block;"></span>
+    </section>
+  </section>
+
+<p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;color: #525252;padding: 0 16px;">
+    <span leaf="">我把缝纫机搬回了自己家，里里外外</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">擦了一遍</span></span>
+    <span leaf="">，机身擦得发亮，放在阳台上。连抽屉里的小零件，我都一个一个擦干净了。阳光照进来，黑漆的机身泛着光，踏板上的花纹都看得清清楚楚，</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">像刚从供销社抬回来那天一样</span></span>
+    <span leaf="">。</span>
+  </p>
+<p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;color: #525252;padding: 0 16px;">
+    <span leaf="">上星期天，女儿放学回来，看见阳台上的缝纫机，问：爸，这是什么？我把她抱上小板凳，脚放在踏板上，教她踩了两下。她的小脚够不着踏板，我在下面帮她托着，她的手扶着我的手。踏板一动，机针就跟着动，她</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">咯咯地笑</span></span>
+    <span leaf="">，说：爸，</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">它会自己走路</span></span>
+    <span leaf="">。</span>
+  </p>
+<p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;color: #525252;padding: 0 16px;">
+    <span leaf="">她踩出来的第一针，</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">线走歪了</span></span>
+    <span leaf="">，歪歪扭扭爬了三厘米。</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">我没拆，留着了</span></span>
+    <span leaf="">。等她长大一点，我再教她走直线，就像当年我妈教我那样：眼睛盯着针脚，手推着布，</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">别急，慢慢来</span></span>
+    <span leaf="">。日子还长，慢慢学。</span>
+  </p>
+  <!-- 组件 4 章节分割线 -->
+  <section style="padding: 0 16px;">
+    <section style="height: 1px;background: #E8E8E8;margin: 64px 0 0;">
+      <span leaf=""><br></span>
+    </section>
+  </section>
+
+  <!-- 章节 ∞ -->
+  <section style="margin-top: 64px;margin-bottom: 32px;padding: 0 16px;">
+    <p style="font-size: 10px;color: #4A5D52;font-weight: 600;letter-spacing: 4px;margin: 0 0 10px;text-transform: uppercase;">
+      <span leaf="">∞ · POSTSCRIPT</span>
+    </p>
+    <h3 style="font-family: 'Noto Serif SC', Georgia, 'Times New Roman', serif;font-size: 22px;font-weight: 700;color: #2B2B2B;margin: 0 0 16px;letter-spacing: 0.5px;line-height: 1.4;">
+      <span leaf="">丢不了的手艺</span>
+    </h3>
+    <section style="width: 40px;height: 2px;background: #4A5D52;">
+      <span leaf=""><br></span>
+    </section>
+  </section>
+
+  <!-- 组件 11 加粗结论段落（结尾金句） -->
+<p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;font-weight: 600;color: #2B2B2B;padding: 0 16px;">
+    <span leaf="">一台缝纫机，踩了40年，踩出了一家人的新衣服，也踩出了一家人的日子。我妈那辈人，没读过几年书，可针线活里的道理，她比谁都懂。针脚还在，线轴还在，布头还在，我妈的手艺，就藏在这些物件里，丢不了。</span>
+  </p>
+  <!-- 回忆提问段整体加粗 -->
+<p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;font-weight: 600;color: #2B2B2B;padding: 0 16px;">
+    <span leaf="">你家那台缝纫机，现在还在吗？要是在，擦一擦，留着吧。家里有这样一台老缝纫机的人，评论区说说你的经历。老物件留住了，家里人的手艺和念想，也就留住了。</span>
+  </p>
+
+  <!-- 组件 14 END 结尾分割线 -->
+  <section style="padding: 0 16px;">
+    <section style="text-align: center;margin: 48px 0 40px;">
+      <section style="display: flex;align-items: center;justify-content: center;">
+        <span style="height: 1px;width: 48px;background: #E8E8E8;margin-right: 16px;"></span>
+        <span style="font-size: 10px;color: #A3A3A3;letter-spacing: 4px;font-weight: 400;"><span leaf="">END</span></span>
+        <span style="height: 1px;width: 48px;background: #E8E8E8;margin-left: 16px;"></span>
+      </section>
+    </section>
+  </section>
+
+  <!-- 组件 15 尾部签名区（关注语居中） -->
+  <section style="padding: 0 16px 40px;">
+    <p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: center;color: #525252;">
+      <span leaf="">关注本的收藏馆，每天一个老故事。</span>
+    </p>
+  </section>
+
+</section>
+  </div>
+</div>
+<script>
+  function gzhShowToast(msg){
+    var t=document.getElementById('gzhToast');
+    t.textContent=msg;t.classList.add('show');
+    clearTimeout(t._timer);
+    t._timer=setTimeout(function(){t.classList.remove('show');},2800);
+  }
+  function gzhCopy(){
+    var el=document.getElementById('gzh-content');
+    var html=el.innerHTML;
+    var text=el.innerText;
+    var btn=document.getElementById('gzhCopyBtn');
+    var ok=false;
+    var handler=null;
+    var ta=document.createElement('textarea');
+    try{
+      // Write the original HTML directly to avoid browser range serialization
+      // injecting values such as text-align:start into the copied markup.
+      handler=function(e){
+        if(!e.clipboardData)return;
+        e.clipboardData.setData('text/html',html);
+        e.clipboardData.setData('text/plain',text);
+        e.preventDefault();
+      };
+      document.addEventListener('copy',handler,{once:true});
+      ta.value=text;
+      ta.setAttribute('readonly','');
+      ta.style.position='fixed';
+      ta.style.left='-9999px';
+      ta.style.top='0';
+      document.body.appendChild(ta);
+      ta.focus();
+      ta.select();
+      ok=document.execCommand('copy');
+    }catch(e){
+      ok=false;
+    }finally{
+      if(ta.parentNode)ta.parentNode.removeChild(ta);
+      if(handler)document.removeEventListener('copy',handler);
+    }
+    if(ok){
+      gzhShowToast('✅ 已复制！去公众号编辑器按 Ctrl/⌘+V 粘贴即可');
+      var old=btn.textContent;btn.textContent='✅ 已复制';
+      setTimeout(function(){btn.textContent=old;},2200);
+    }else{
+      gzhShowToast('⚠ 浏览器阻止复制，请换 Edge/Chrome 后重试');
+    }
+  }
+</script>
+</body>
+</html>
