@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2026-12-11-03-zen · 公众号排版预览</title>
+<style>
+  body{margin:0;background:#eef0f2;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif;-webkit-text-size-adjust:100%;}
+  .gzh-toolbar{position:fixed;top:0;left:0;right:0;height:54px;background:#ffffff;box-shadow:0 1px 10px rgba(0,0,0,.08);display:flex;align-items:center;justify-content:space-between;padding:0 16px;z-index:99;}
+  .gzh-hint{font-size:13px;color:#6b7280;line-height:1.4;}
+  .gzh-hint b{color:#111827;}
+  .gzh-copy{background:#059669;color:#fff;border:0;border-radius:9px;padding:10px 20px;font-size:14px;font-weight:700;cursor:pointer;box-shadow:0 3px 10px rgba(5,150,105,.28);white-space:nowrap;transition:transform .08s,background .15s;}
+  .gzh-copy:hover{background:#047857;}
+  .gzh-copy:active{transform:translateY(1px);}
+  .gzh-toast{position:fixed;top:66px;left:50%;transform:translateX(-50%);background:#111827;color:#fff;padding:11px 20px;border-radius:10px;font-size:14px;font-weight:600;opacity:0;pointer-events:none;transition:opacity .25s;z-index:100;box-shadow:0 6px 20px rgba(0,0,0,.25);max-width:88vw;text-align:center;}
+  .gzh-toast.show{opacity:1;}
+  .gzh-stage{max-width:700px;margin:78px auto 64px;padding:0 8px;}
+  @media(max-width:520px){.gzh-hint{max-width:150px;}}
+</style>
+</head>
+<body>
+<div class="gzh-toolbar">
+  <span class="gzh-hint">👇 下方是排版效果 · 点右侧 <b>复制</b> 直接粘到公众号</span>
+  <button class="gzh-copy" id="gzhCopyBtn" onclick="gzhCopy()">📋 复制到公众号</button>
+</div>
+<div class="gzh-toast" id="gzhToast"></div>
+<div class="gzh-stage">
+  <div id="gzh-content">
+<section style="max-width: 677px;margin: 0 auto;background: #FFFFFF;font-family: -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;color: #525252;line-height: 1.9;letter-spacing: 0.3px;overflow-x: hidden;">
+
+  <!-- 组件 2 开头引言卡片 -->
+  <section style="margin: 32px 16px 48px;padding: 40px 24px;border-top: 1px solid #E8E8E8;border-bottom: 1px solid #E8E8E8;text-align: center;">
+    <p style="font-family: 'Noto Serif SC', Georgia, 'Times New Roman', serif;font-size: 19px;font-weight: 600;color: #2B2B2B;margin: 0 0 28px;line-height: 1.85;letter-spacing: 0.8px;">
+      <span leaf="">一口锅养不活一村人，</span><span leaf="">可一村人守得住一口锅。</span>
+    </p>
+    <p style="font-size: 12px;color: #A3A3A3;margin: 0;letter-spacing: 1.5px;">
+      <span leaf="">—— 本的收藏馆</span>
+    </p>
+  </section>
+
+  <!-- 组件 3 前言导读区域（极简目录） -->
+  <section style="padding: 0 16px 48px;">
+    <p style="font-size: 11px;color: #A3A3A3;margin: 0 0 20px;letter-spacing: 2px;text-transform: uppercase;">
+      <span leaf="">本文脉络</span>
+    </p>
+    <section style="border-top: 1px solid #E8E8E8;">
+      <section style="display: flex;">
+        <section style="flex: 1;padding: 18px 12px 18px 0;border-bottom: 1px solid #E8E8E8;border-right: 1px solid #E8E8E8;margin-right: 16px;">
+          <p style="font-size: 11px;color: #4A5D52;font-weight: 600;margin: 0 0 6px;letter-spacing: 1px;"><span leaf="">01</span></p>
+          <p style="font-size: 13px;color: #2B2B2B;margin: 0;font-weight: 500;line-height: 1.5;"><span leaf="">老屋里的锅</span></p>
+        </section>
+        <section style="flex: 1;padding: 18px 12px 18px 0;border-bottom: 1px solid #E8E8E8;border-right: 1px solid #E8E8E8;margin-right: 16px;">
+          <p style="font-size: 11px;color: #4A5D52;font-weight: 600;margin: 0 0 6px;letter-spacing: 1px;"><span leaf="">02</span></p>
+          <p style="font-size: 13px;color: #2B2B2B;margin: 0;font-weight: 500;line-height: 1.5;"><span leaf="">一锅粥</span></p>
+        </section>
+        <section style="flex: 1;padding: 18px 0 18px 0;border-bottom: 1px solid #E8E8E8;">
+          <p style="font-size: 11px;color: #4A5D52;font-weight: 600;margin: 0 0 6px;letter-spacing: 1px;"><span leaf="">03</span></p>
+          <p style="font-size: 13px;color: #2B2B2B;margin: 0;font-weight: 500;line-height: 1.5;"><span leaf="">同锅同命</span></p>
+        </section>
+      </section>
+    </section>
+  </section>
+
+  <!-- 组件 4 章节分割线 -->
+  <section style="padding: 0 16px;">
+    <section style="height: 1px;background: #E8E8E8;margin: 64px 0 0;">
+      <span leaf=""><br></span>
+    </section>
+  </section>
+
+  <!-- 第一章 -->
+  <section style="margin-top: 64px;margin-bottom: 32px;padding: 0 16px;">
+    <p style="font-size: 10px;color: #4A5D52;font-weight: 600;letter-spacing: 4px;margin: 0 0 10px;text-transform: uppercase;">
+      <span leaf="">01 · THE POT</span>
+    </p>
+    <h3 style="font-family: 'Noto Serif SC', Georgia, 'Times New Roman', serif;font-size: 22px;font-weight: 700;color: #2B2B2B;margin: 0 0 16px;letter-spacing: 0.5px;line-height: 1.4;">
+      <span leaf="">老屋里的锅</span>
+    </h3>
+    <section style="width: 40px;height: 2px;background: #4A5D52;">
+      <span leaf=""><br></span>
+    </section>
+  </section>
+
+  <p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;color: #525252;padding: 0 16px;">
+    <span leaf="">村口那间老屋里，那口</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">大铁锅还在</span></span>
+    <span leaf="">，锅盖早就不见了。锅身黑得发亮，锅沿上刻着四个字，磨得只剩一半了——</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">同锅同命</span></span>
+    <span leaf="">。村里人路过，都要伸手摸一摸锅沿，像摸一块</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">祖传的牌位</span></span>
+    <span leaf="">，摸完才往前走。</span>
+  </p>
+  <p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;color: #525252;padding: 0 16px;">
+    <span leaf="">这口锅，是</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">1959年救了全村人的命</span></span>
+    <span leaf="">。那年闹饥荒，地里</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">颗粒无收</span></span>
+    <span leaf="">，各家各户的粮缸都见了底，野菜挖光了，树皮也快啃完了。锅本来是过年杀猪菜用的，一年到头只烧一回，谁也没想到，它有一天会</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">用来救命</span></span>
+    <span leaf="">。</span>
+  </p>
+  <p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;color: #525252;padding: 0 16px;">
+    <span leaf="">村长王老栓站在打谷场上，拍了拍那口锅：“各家把</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">最后一点粮</span></span>
+    <span leaf="">都拿出来，每天一锅稀粥，</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">全村300口人</span></span>
+    <span leaf="">，排队领，</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">谁也不许多舀</span></span>
+    <span leaf="">。”话音落下，打谷场上静得能听见风声，没一个人吭声。</span>
+  </p>
+
+  <!-- 组件 10 图片 1 -->
+  <section style="margin: 0 16px 10px;border: 1px solid #E8E8E8;">
+    <section style="margin: 0;overflow: hidden;">
+      <span leaf=""><img src="images/03-1.jpg" style="max-width: 100%;display: block;"></span>
+    </section>
+  </section>
+
+  <p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;color: #525252;padding: 0 16px;">
+    <span leaf="">锅口</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">一米二宽</span></span>
+    <span leaf="">，三个壮汉抬着才挪得动，锅底厚得像块铁板。锅里添上水，米一把，糠一把，野菜一把，熬出来的粥</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">稀得能照见人影</span></span>
+    <span leaf="">。王老栓握一把长木勺，站在锅边分粥，</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">勺子从不歪</span></span>
+    <span leaf="">。</span>
+  </p>
+  <p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;color: #525252;padding: 0 16px;">
+    <span leaf="">排队的人端着</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">破碗</span></span>
+    <span leaf="">，碗沿磕掉了一块，碗底裂了一道纹。谁家碗大，谁家碗小，一眼就能看出来。</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">老人排在前头</span></span>
+    <span leaf="">，孩子跟在后头，队伍从打谷场排到村口的老槐树下，</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">没人敢插队</span></span>
+    <span leaf="">，也没人敢出声。</span>
+  </p>
+  <p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;color: #525252;padding: 0 16px;">
+    <span leaf="">粥一开锅，</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">香味飘出半个村子</span></span>
+    <span leaf="">。有人咽口水，有人盯着木勺，眼睛一眨不眨。王老栓</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">一勺一勺舀下去</span></span>
+    <span leaf="">，舀到谁，谁就双手接过去，蹲到墙根底下，埋头喝起来，喝完还要</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">把碗沿舔一圈</span></span>
+    <span leaf="">。</span>
+  </p>
+
+  <!-- 组件 4 章节分割线 -->
+  <section style="padding: 0 16px;">
+    <section style="height: 1px;background: #E8E8E8;margin: 64px 0 0;">
+      <span leaf=""><br></span>
+    </section>
+  </section>
+
+  <!-- 第二章 -->
+  <section style="margin-top: 64px;margin-bottom: 32px;padding: 0 16px;">
+    <p style="font-size: 10px;color: #4A5D52;font-weight: 600;letter-spacing: 4px;margin: 0 0 10px;text-transform: uppercase;">
+      <span leaf="">02 · THE PORRIDGE</span>
+    </p>
+    <h3 style="font-family: 'Noto Serif SC', Georgia, 'Times New Roman', serif;font-size: 22px;font-weight: 700;color: #2B2B2B;margin: 0 0 16px;letter-spacing: 0.5px;line-height: 1.4;">
+      <span leaf="">一锅粥救全村</span>
+    </h3>
+    <section style="width: 40px;height: 2px;background: #4A5D52;">
+      <span leaf=""><br></span>
+    </section>
+  </section>
+
+  <p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;color: #525252;padding: 0 16px;">
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">第三天就出事了</span></span>
+    <span leaf="">。张二狗舀了一勺，趁王老栓转身，又把碗往锅边一伸，勺子还没碰到粥，就被王老栓</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">一把按住了手腕</span></span>
+    <span leaf="">。碗里的粥洒了半碗，地上溅出一片白点，</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">众人的眼睛全盯了过来</span></span>
+    <span leaf="">。</span>
+  </p>
+  <p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;color: #525252;padding: 0 16px;">
+    <span leaf="">“</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">你多舀一勺，别人就少一口</span></span>
+    <span leaf="">。”王老栓把他的碗推回去，“300口人，</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">一人一勺</span></span>
+    <span leaf="">，少一勺都不行。”张二狗脸涨得通红，蹲在地上不吭声，手指头抠着地上的土，</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">抠出一道浅沟</span></span>
+    <span leaf="">。</span>
+  </p>
+  <p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;color: #525252;padding: 0 16px;">
+    <span leaf="">更难的是</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">藏粮</span></span>
+    <span leaf="">。李老四家地窖里还剩</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">半袋高粱</span></span>
+    <span leaf="">，捂得死死的，谁问都说没有。他媳妇半夜起来，把高粱磨成面，烙了饼，</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">藏在被窝里</span></span>
+    <span leaf="">给孩子吃，孩子吃得满嘴是渣，还不忘把饼屑捡起来。</span>
+  </p>
+  <p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;color: #525252;padding: 0 16px;">
+    <span leaf="">事情还是</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">露了馅</span></span>
+    <span leaf="">。李老四的孩子拿着半块饼在村口啃，被人看见了。打谷场上</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">吵翻了天</span></span>
+    <span leaf="">，有人拍桌子，有人指着李老四的鼻子骂，说他</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">断了全村人的活路</span></span>
+    <span leaf="">，骂声传出老远，连邻村的狗都叫了起来。</span>
+  </p>
+  <p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;color: #525252;padding: 0 16px;">
+    <span leaf="">李老四梗着脖子：“我家三口人，半袋高粱</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">能撑十天</span></span>
+    <span leaf="">。交上去，一锅粥里</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">才多几粒米</span></span>
+    <span leaf="">，凭什么？”王老栓</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">没说话</span></span>
+    <span leaf="">，蹲下来，点了一袋烟，烟灰落在鞋面上，一点一点往下掉，风一吹就散了。</span>
+  </p>
+  <p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;color: #525252;padding: 0 16px;">
+    <span leaf="">那天晚上，王老栓</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">一家一家敲门</span></span>
+    <span leaf="">。他不骂人，也不讲大道理，就问一句：“你家缸里还有粮吗？有，</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">匀一点出来</span></span>
+    <span leaf="">；没有，我这就走。”话说到这份上，藏粮的人家，一家一家</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">把粮袋子提了出来</span></span>
+    <span leaf="">。</span>
+  </p>
+  <p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;color: #525252;padding: 0 16px;">
+    <span leaf="">粮袋子上有补丁，</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">补丁摞着补丁</span></span>
+    <span leaf="">，袋口用麻绳扎着。有的袋子里只剩一把米，有的只剩半碗糠。王老栓一袋一袋接过来，记在本子上，谁家交了多少，</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">一笔一笔写清楚</span></span>
+    <span leaf="">，</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">半个字也不含糊</span></span>
+    <span leaf="">。</span>
+  </p>
+  <p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;color: #525252;padding: 0 16px;">
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">粥又熬上了</span></span>
+    <span leaf="">。可没过几天，邻村的人来了。</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">十几口人</span></span>
+    <span leaf="">，扶老携幼，站在村口，碗端在手里，衣裳上打满了补丁，鞋底磨穿了，脚上沾满了泥。眼睛盯着那口冒热气的锅，</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">谁也不敢往前走一步</span></span>
+    <span leaf="">，脚步声都放轻了。</span>
+  </p>
+
+  <!-- 组件 10 图片 2 -->
+  <section style="margin: 0 16px 10px;border: 1px solid #E8E8E8;">
+    <section style="margin: 0;overflow: hidden;">
+      <span leaf=""><img src="images/03-2.jpg" style="max-width: 100%;display: block;"></span>
+    </section>
+  </section>
+
+  <p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;color: #525252;padding: 0 16px;">
+    <span leaf="">领头的是邻村的刘老汉，腿一软，跪在王老栓面前：“老栓兄弟，村里</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">三天没开锅了</span></span>
+    <span leaf="">，孩子饿得直哭，求你给口粥喝。”他身后的人跟着</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">跪了一片</span></span>
+    <span leaf="">，破碗摆了一地，碗里</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">连一粒米都没有</span></span>
+    <span leaf="">。</span>
+  </p>
+  <p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;color: #525252;padding: 0 16px;">
+    <span leaf="">村里人</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">炸了锅</span></span>
+    <span leaf="">。张二狗第一个跳出来：“自家300口人还不够分，哪有多的给外人？</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">把他们赶走</span></span>
+    <span leaf="">！”好几个人跟着喊，锄头都扛上了肩，打谷场上一下子乱了套，</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">喊声压过了锅里的沸腾声</span></span>
+    <span leaf="">。</span>
+  </p>
+  <p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;color: #525252;padding: 0 16px;">
+    <span leaf="">王老栓站在锅边，</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">半天没说话</span></span>
+    <span leaf="">。锅里的粥咕嘟咕嘟冒泡，木勺还攥在他手里。他看看锅里的粥，又看看村口那十几张</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">饿得发青的脸</span></span>
+    <span leaf="">，</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">眉头拧成了一个疙瘩</span></span>
+    <span leaf="">，手背上的青筋鼓了起来，连喘气声都听得见。</span>
+  </p>
+  <p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;color: #525252;padding: 0 16px;">
+    <span leaf="">“赶走？”王老栓把木勺往锅沿上一磕，“今天赶走他们，</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">明天饿死在村口的，就是咱们的亲戚</span></span>
+    <span leaf="">。谁家没有嫁到邻村的闺女？谁家没有娶进门的邻村媳妇？”一句话问出来，</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">喊声一下子小了</span></span>
+    <span leaf="">。</span>
+  </p>
+  <p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;color: #525252;padding: 0 16px;">
+    <span leaf="">话音没落，王老栓转身回了家，脚步声踩得咚咚响，扛出</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">自家最后半袋高粱</span></span>
+    <span leaf="">，袋口一解，哗啦一声，</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">全倒进了锅里</span></span>
+    <span leaf="">。</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">众人愣住了</span></span>
+    <span leaf="">，连李老四都张大了嘴，半天合不上，烟袋锅子掉在地上都没顾上捡。</span>
+  </p>
+  <p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;color: #525252;padding: 0 16px;">
+    <span leaf="">“这锅是</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">我爹传下来的</span></span>
+    <span leaf="">。”王老栓指着锅沿上那四个字，“同锅同命。爹临走前说，</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">锅在，村就在</span></span>
+    <span leaf="">。一口锅，养不活一村人，可一村人，</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">能守住一口锅</span></span>
+    <span leaf="">。”他说完这句话，锅边的白气正往上冒。</span>
+  </p>
+  <p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;color: #525252;padding: 0 16px;">
+    <span leaf="">锅里的粥翻上来，高粱粒一颗一颗浮出水面。刘老汉抹了一把脸，端着碗</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">排到队尾</span></span>
+    <span leaf="">。村里人你看我，我看你，一个一个，</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">把碗往后挪了挪</span></span>
+    <span leaf="">，给邻村的人腾出位置，</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">队伍一下子长了一截</span></span>
+    <span leaf="">。</span>
+  </p>
+
+  <!-- 组件 4 章节分割线 -->
+  <section style="padding: 0 16px;">
+    <section style="height: 1px;background: #E8E8E8;margin: 64px 0 0;">
+      <span leaf=""><br></span>
+    </section>
+  </section>
+
+  <!-- 第三章 -->
+  <section style="margin-top: 64px;margin-bottom: 32px;padding: 0 16px;">
+    <p style="font-size: 10px;color: #4A5D52;font-weight: 600;letter-spacing: 4px;margin: 0 0 10px;text-transform: uppercase;">
+      <span leaf="">03 · ONE POT ONE FATE</span>
+    </p>
+    <h3 style="font-family: 'Noto Serif SC', Georgia, 'Times New Roman', serif;font-size: 22px;font-weight: 700;color: #2B2B2B;margin: 0 0 16px;letter-spacing: 0.5px;line-height: 1.4;">
+      <span leaf="">同锅同命</span>
+    </h3>
+    <section style="width: 40px;height: 2px;background: #4A5D52;">
+      <span leaf=""><br></span>
+    </section>
+  </section>
+
+  <p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;color: #525252;padding: 0 16px;">
+    <span leaf="">那天之后，粥还是稀，可</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">没人再多舀一勺</span></span>
+    <span leaf="">，</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">没人再藏一粒粮</span></span>
+    <span leaf="">。邻村的人每天来，领了粥，帮村里挑水、劈柴，干完活才走。两个村子，一口锅，就这么熬过了一整个冬天，</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">谁也没掉队</span></span>
+    <span leaf="">。</span>
+  </p>
+  <p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;color: #525252;padding: 0 16px;">
+    <span leaf="">开春了，地里冒出绿芽，河边的柳树抽了芽，野菜也冒了头。村里人凑钱，给王老栓家送去一袋新粮，他摆摆手，没要，只说了一句：“</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">锅还在，人就还在</span></span>
+    <span leaf="">。”那袋新粮，又倒回了锅里，熬成了村里</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">第一锅春粥</span></span>
+    <span leaf="">。</span>
+  </p>
+
+  <!-- 组件 10 图片 3 -->
+  <section style="margin: 0 16px 10px;border: 1px solid #E8E8E8;">
+    <section style="margin: 0;overflow: hidden;">
+      <span leaf=""><img src="images/03-3.jpg" style="max-width: 100%;display: block;"></span>
+    </section>
+  </section>
+
+  <p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;color: #525252;padding: 0 16px;">
+    <span leaf="">如今那口锅</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">还摆在村口老屋里</span></span>
+    <span leaf="">，锅沿上的四个字，磨得只剩一半，锅底</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">还留着当年的烟灰</span></span>
+    <span leaf="">。村里办喜事，还用它熬一大锅菜，蒸气一冒，半个村子都闻得见香味，孩子们</span>
+    <span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">围着锅转</span></span>
+    <span leaf="">，伸着脖子往里看。</span>
+  </p>
+
+  <!-- 组件 4 章节分割线 -->
+  <section style="padding: 0 16px;">
+    <section style="height: 1px;background: #E8E8E8;margin: 64px 0 0;">
+      <span leaf=""><br></span>
+    </section>
+  </section>
+
+  <!-- 结语章节 -->
+  <section style="margin-top: 64px;margin-bottom: 32px;padding: 0 16px;">
+    <p style="font-size: 10px;color: #4A5D52;font-weight: 600;letter-spacing: 4px;margin: 0 0 10px;text-transform: uppercase;">
+      <span leaf="">∞ · POSTSCRIPT</span>
+    </p>
+    <h3 style="font-family: 'Noto Serif SC', Georgia, 'Times New Roman', serif;font-size: 22px;font-weight: 700;color: #2B2B2B;margin: 0 0 16px;letter-spacing: 0.5px;line-height: 1.4;">
+      <span leaf="">同锅同命</span>
+    </h3>
+    <section style="width: 40px;height: 2px;background: #4A5D52;">
+      <span leaf=""><br></span>
+    </section>
+  </section>
+
+  <!-- 组件 11 加粗结论段落（结尾金句） -->
+  <p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;font-weight: 600;color: #2B2B2B;padding: 0 16px;">
+    <span leaf="">一口锅养不活一村人，可一村人守得住一口锅。</span>
+  </p>
+
+  <!-- 问经历段（整段整体加粗，组件 11 样式） -->
+  <p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;font-weight: 600;color: #2B2B2B;padding: 0 16px;">
+    <span leaf="">你们村里，也有这样一口老锅、一件老物件吗？它背后藏着什么故事？评论区说说你的经历。</span>
+  </p>
+
+  <!-- 组件 8c 极细线旁注（改编注明） -->
+  <section style="border-left: 1px solid #E8E8E8;padding: 8px 16px;margin: 0 16px 28px;">
+    <p style="font-size: 13px;color: #A3A3A3;margin: 0;line-height: 1.9;text-align: justify;font-style: italic;">
+      <span leaf="">（根据民间传说改编）</span>
+    </p>
+  </section>
+
+  <!-- 组件 14 END 结尾分割线 -->
+  <section style="padding: 0 16px;">
+    <section style="text-align: center;margin: 48px 0 40px;">
+      <section style="display: flex;align-items: center;justify-content: center;">
+        <span style="height: 1px;width: 48px;background: #E8E8E8;margin-right: 16px;"></span>
+        <span style="font-size: 10px;color: #A3A3A3;letter-spacing: 4px;font-weight: 400;"><span leaf="">END</span></span>
+        <span style="height: 1px;width: 48px;background: #E8E8E8;margin-left: 16px;"></span>
+      </section>
+    </section>
+  </section>
+
+  <!-- 组件 15 尾部签名区（关注语居中） -->
+  <section style="padding: 0 16px 40px;">
+    <p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: center;color: #525252;">
+      <span leaf="">关注本的收藏馆，每天一个老故事。</span>
+    </p>
+  </section>
+
+</section>
+  </div>
+</div>
+<script>
+  function gzhShowToast(msg){
+    var t=document.getElementById('gzhToast');
+    t.textContent=msg;t.classList.add('show');
+    clearTimeout(t._timer);
+    t._timer=setTimeout(function(){t.classList.remove('show');},2800);
+  }
+  function gzhCopy(){
+    var el=document.getElementById('gzh-content');
+    var html=el.innerHTML;
+    var text=el.innerText;
+    var btn=document.getElementById('gzhCopyBtn');
+    var ok=false;
+    var handler=null;
+    var ta=document.createElement('textarea');
+    try{
+      // Write the original HTML directly to avoid browser range serialization
+      // injecting values such as text-align:start into the copied markup.
+      handler=function(e){
+        if(!e.clipboardData)return;
+        e.clipboardData.setData('text/html',html);
+        e.clipboardData.setData('text/plain',text);
+        e.preventDefault();
+      };
+      document.addEventListener('copy',handler,{once:true});
+      ta.value=text;
+      ta.setAttribute('readonly','');
+      ta.style.position='fixed';
+      ta.style.left='-9999px';
+      ta.style.top='0';
+      document.body.appendChild(ta);
+      ta.focus();
+      ta.select();
+      ok=document.execCommand('copy');
+    }catch(e){
+      ok=false;
+    }finally{
+      if(ta.parentNode)ta.parentNode.removeChild(ta);
+      if(handler)document.removeEventListener('copy',handler);
+    }
+    if(ok){
+      gzhShowToast('✅ 已复制！去公众号编辑器按 Ctrl/⌘+V 粘贴即可');
+      var old=btn.textContent;btn.textContent='✅ 已复制';
+      setTimeout(function(){btn.textContent=old;},2200);
+    }else{
+      gzhShowToast('⚠ 浏览器阻止复制，请换 Edge/Chrome 后重试');
+    }
+  }
+</script>
+</body>
+</html>
