@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2026-12-12-04-zen · 公众号排版预览</title>
+<style>
+  body{margin:0;background:#eef0f2;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif;-webkit-text-size-adjust:100%;}
+  .gzh-toolbar{position:fixed;top:0;left:0;right:0;height:54px;background:#ffffff;box-shadow:0 1px 10px rgba(0,0,0,.08);display:flex;align-items:center;justify-content:space-between;padding:0 16px;z-index:99;}
+  .gzh-hint{font-size:13px;color:#6b7280;line-height:1.4;}
+  .gzh-hint b{color:#111827;}
+  .gzh-copy{background:#059669;color:#fff;border:0;border-radius:9px;padding:10px 20px;font-size:14px;font-weight:700;cursor:pointer;box-shadow:0 3px 10px rgba(5,150,105,.28);white-space:nowrap;transition:transform .08s,background .15s;}
+  .gzh-copy:hover{background:#047857;}
+  .gzh-copy:active{transform:translateY(1px);}
+  .gzh-toast{position:fixed;top:66px;left:50%;transform:translateX(-50%);background:#111827;color:#fff;padding:11px 20px;border-radius:10px;font-size:14px;font-weight:600;opacity:0;pointer-events:none;transition:opacity .25s;z-index:100;box-shadow:0 6px 20px rgba(0,0,0,.25);max-width:88vw;text-align:center;}
+  .gzh-toast.show{opacity:1;}
+  .gzh-stage{max-width:700px;margin:78px auto 64px;padding:0 8px;}
+  @media(max-width:520px){.gzh-hint{max-width:150px;}}
+</style>
+</head>
+<body>
+<div class="gzh-toolbar">
+  <span class="gzh-hint">👇 下方是排版效果 · 点右侧 <b>复制</b> 直接粘到公众号</span>
+  <button class="gzh-copy" id="gzhCopyBtn" onclick="gzhCopy()">📋 复制到公众号</button>
+</div>
+<div class="gzh-toast" id="gzhToast"></div>
+<div class="gzh-stage">
+  <div id="gzh-content">
+<section style="max-width: 677px;margin: 0 auto;background: #FFFFFF;font-family: -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;color: #525252;line-height: 1.9;letter-spacing: 0.3px;overflow-x: hidden;">
+
+  <!-- 组件 2 开头引言卡片 -->
+  <section style="margin: 32px 16px 48px;padding: 40px 24px;border-top: 1px solid #E8E8E8;border-bottom: 1px solid #E8E8E8;text-align: center;">
+    <p style="font-family: 'Noto Serif SC', Georgia, 'Times New Roman', serif;font-size: 19px;font-weight: 600;color: #2B2B2B;margin: 0 0 28px;line-height: 1.85;letter-spacing: 0.8px;">
+      <span leaf="">洗澡是件小事，小事做对了，就是大事。</span>
+    </p>
+    <p style="font-size: 12px;color: #A3A3A3;margin: 0;letter-spacing: 1.5px;">
+      <span leaf="">—— 本的收藏馆</span>
+    </p>
+  </section>
+
+  <!-- 组件 3 前言导读区域（极简目录） -->
+  <section style="padding: 0 16px 48px;">
+    <p style="font-size: 11px;color: #A3A3A3;margin: 0 0 20px;letter-spacing: 2px;text-transform: uppercase;">
+      <span leaf="">本文脉络</span>
+    </p>
+    <section style="border-top: 1px solid #E8E8E8;">
+      <section style="display: flex;">
+        <section style="flex: 1;padding: 18px 12px 18px 0;border-bottom: 1px solid #E8E8E8;border-right: 1px solid #E8E8E8;margin-right: 16px;">
+          <p style="font-size: 11px;color: #4A5D52;font-weight: 600;margin: 0 0 6px;letter-spacing: 1px;"><span leaf="">01</span></p>
+          <p style="font-size: 13px;color: #2B2B2B;margin: 0;font-weight: 500;line-height: 1.5;"><span leaf="">水温</span></p>
+        </section>
+        <section style="flex: 1;padding: 18px 12px 18px 0;border-bottom: 1px solid #E8E8E8;border-right: 1px solid #E8E8E8;margin-right: 16px;">
+          <p style="font-size: 11px;color: #4A5D52;font-weight: 600;margin: 0 0 6px;letter-spacing: 1px;"><span leaf="">02</span></p>
+          <p style="font-size: 13px;color: #2B2B2B;margin: 0;font-weight: 500;line-height: 1.5;"><span leaf="">肚子</span></p>
+        </section>
+        <section style="flex: 1;padding: 18px 0 18px 0;border-bottom: 1px solid #E8E8E8;">
+          <p style="font-size: 11px;color: #4A5D52;font-weight: 600;margin: 0 0 6px;letter-spacing: 1px;"><span leaf="">03</span></p>
+          <p style="font-size: 13px;color: #2B2B2B;margin: 0;font-weight: 500;line-height: 1.5;"><span leaf="">起身</span></p>
+        </section>
+      </section>
+    </section>
+  </section>
+
+  <!-- 前言正文 -->
+  <section style="padding: 0 0 20px;">
+<p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;color: #525252;padding: 0 16px;">
+<span leaf="">王大爷</span>
+<span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">72岁</span></span>
+<span leaf="">，身体一直硬朗。去年冬天的一个晚上，他洗了个热水澡，出来没走两步，眼前一黑，倒在了浴室门口。老伴在外面喊了半天没人应，推门一看，他躺在地上，脸发白。</span>
+</p>
+<p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;color: #525252;padding: 0 16px;">
+<span leaf="">送到医院，医生说了一句话：“</span>
+<span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">老人冬天洗澡</span></span>
+<span leaf="">，最怕的不是冷，是这三件事。”王大爷出院以后，把这三件事写在纸上，贴在了浴室门后头。王大爷在医院里住了三天，第三天出院，医生又叮嘱了一遍：洗澡别图烫，时间别图长。</span>
+</p>
+<p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;color: #525252;padding: 0 16px;">
+<span leaf="">王大爷出院回家的那天，老伴把那张纸贴在了浴室门后头，又用胶带把四个角都粘了一遍。她说：“</span>
+<span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">以后洗澡</span></span>
+<span leaf="">，先看一眼这张纸，再进去。”王大爷点点头，把这句话记下了。</span>
+</p>
+  </section>
+
+  <!-- 组件 4 章节分割线 -->
+  <section style="padding: 0 16px;">
+    <section style="height: 1px;background: #E8E8E8;margin: 64px 0 0;">
+      <span leaf=""><br></span>
+    </section>
+  </section>
+
+  <!-- 章节标题 -->
+  <section style="margin-top: 64px;margin-bottom: 32px;padding: 0 16px;">
+    <p style="font-size: 10px;color: #4A5D52;font-weight: 600;letter-spacing: 4px;margin: 0 0 10px;text-transform: uppercase;">
+      <span leaf="">01 · WATER</span>
+    </p>
+    <h3 style="font-family: 'Noto Serif SC', Georgia, 'Times New Roman', serif;font-size: 22px;font-weight: 700;color: #2B2B2B;margin: 0 0 16px;letter-spacing: 0.5px;line-height: 1.4;">
+      <span leaf="">第一件：水太热，洗太久</span>
+    </h3>
+    <section style="width: 40px;height: 2px;background: #4A5D52;">
+      <span leaf=""><br></span>
+    </section>
+  </section>
+
+<p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;color: #525252;padding: 0 16px;">
+<span leaf="">第一件：水太热，洗太久。热水一烫，血管一下子张开，血压往下掉，人就晕。冬天水温别超过</span>
+<span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">40度</span></span>
+<span leaf="">，拿手腕试一试，不烫手就行。洗澡别超过</span>
+<span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">15分钟</span></span>
+<span leaf="">，洗得越久，越容易晕。</span>
+</p>
+
+<p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;color: #525252;padding: 0 16px;">
+<span leaf="">王大爷以前洗澡，</span>
+<span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">水龙头一开就是最烫那档</span></span>
+<span leaf="">，站在底下冲得浑身发红才舒服。医生说，老人皮肤薄，烫水冲久了，皮肤干、发痒，越挠越厉害，冬天更要少用烫水。他以前洗完澡，背上总起小红点，挠得睡不着觉，现在不挠了。</span>
+</p>
+
+<p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;color: #525252;padding: 0 16px;">
+<span leaf="">王大爷现在洗澡，先把水温调到不烫手的档，再拿手腕试一试，试好了才进去。他说：“</span>
+<span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">手腕试水</span></span>
+<span leaf="">，比手心准，手心皮厚，试不出来。”这个法子，是李奶奶教他的。他学会了这个法子，又教给了楼下的老邻居，一传十，十传百。</span>
+</p>
+
+  <!-- 组件 10 图片 -->
+  <section style="margin: 0 16px 10px;border: 1px solid #E8E8E8;">
+    <section style="margin: 0;overflow: hidden;">
+      <span leaf=""><img src="images/04-1.jpg" style="max-width: 100%;display: block;"></span>
+    </section>
+  </section>
+
+<p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;color: #525252;padding: 0 16px;">
+<span leaf="">邻居李奶奶就是个例子。她喜欢烫水，洗一次澡要半小时，出来总说头晕。后来改成温水，洗</span>
+<span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">10分钟</span></span>
+<span leaf="">就出来，头晕的毛病再也没犯过。她说：“</span>
+<span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">水温降下来</span></span>
+<span leaf="">，人才舒服。”她说这话的时候，正在阳台上晾衣服，顺手把水温的事又念叨了一遍。</span>
+</p>
+
+  <!-- 组件 4 章节分割线 -->
+  <section style="padding: 0 16px;">
+    <section style="height: 1px;background: #E8E8E8;margin: 64px 0 0;">
+      <span leaf=""><br></span>
+    </section>
+  </section>
+
+  <!-- 章节标题 -->
+  <section style="margin-top: 64px;margin-bottom: 32px;padding: 0 16px;">
+    <p style="font-size: 10px;color: #4A5D52;font-weight: 600;letter-spacing: 4px;margin: 0 0 10px;text-transform: uppercase;">
+      <span leaf="">02 · STOMACH</span>
+    </p>
+    <h3 style="font-family: 'Noto Serif SC', Georgia, 'Times New Roman', serif;font-size: 22px;font-weight: 700;color: #2B2B2B;margin: 0 0 16px;letter-spacing: 0.5px;line-height: 1.4;">
+      <span leaf="">第二件：空腹洗，刚吃饱洗</span>
+    </h3>
+    <section style="width: 40px;height: 2px;background: #4A5D52;">
+      <span leaf=""><br></span>
+    </section>
+  </section>
+
+<p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;color: #525252;padding: 0 16px;">
+<span leaf="">第二件：</span>
+<span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">空着肚子洗</span></span>
+<span leaf="">，或者</span>
+<span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">刚吃饱就洗</span></span>
+<span leaf="">。空腹洗澡，血糖低，容易晕；刚吃饱洗澡，血都跑到皮肤上去了，胃里没血帮忙消化，肚子胀，心里慌。最好的时间，是饭后一个小时。</span>
+</p>
+
+<p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;color: #525252;padding: 0 16px;">
+<span leaf="">王大爷那天就是晚饭没吃几口，饿着肚子去洗的澡。医生说，洗澡前先吃点东西，哪怕</span>
+<span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">半个馒头、一杯热水</span></span>
+<span leaf="">，垫一垫再进去，人就不容易发虚。空着肚子洗澡，血糖低，人发虚，站都站不稳，浴室里又没人扶，最容易出事。</span>
+</p>
+
+<p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;color: #525252;padding: 0 16px;">
+<span leaf="">现在，王大爷洗澡前，先吃半个馒头，再喝一杯热水，垫一垫再进去。他说：“</span>
+<span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">肚子里有了东西</span></span>
+<span leaf="">，洗澡的时候心里踏实，手脚也有劲。”还有一种情况也得注意：早上刚起床就洗澡。刚睡醒，血压本来就往上走，再一碰热水，人更容易晕。早上洗澡，先在床边坐一会儿，喝半杯温水，缓</span>
+<span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">5分钟</span></span>
+<span leaf="">再进浴室。</span>
+</p>
+
+  <!-- 组件 10 图片 -->
+  <section style="margin: 0 16px 10px;border: 1px solid #E8E8E8;">
+    <section style="margin: 0;overflow: hidden;">
+      <span leaf=""><img src="images/04-2.jpg" style="max-width: 100%;display: block;"></span>
+    </section>
+  </section>
+
+  <!-- 组件 4 章节分割线 -->
+  <section style="padding: 0 16px;">
+    <section style="height: 1px;background: #E8E8E8;margin: 64px 0 0;">
+      <span leaf=""><br></span>
+    </section>
+  </section>
+
+  <!-- 章节标题 -->
+  <section style="margin-top: 64px;margin-bottom: 32px;padding: 0 16px;">
+    <p style="font-size: 10px;color: #4A5D52;font-weight: 600;letter-spacing: 4px;margin: 0 0 10px;text-transform: uppercase;">
+      <span leaf="">03 · GETTING UP</span>
+    </p>
+    <h3 style="font-family: 'Noto Serif SC', Georgia, 'Times New Roman', serif;font-size: 22px;font-weight: 700;color: #2B2B2B;margin: 0 0 16px;letter-spacing: 0.5px;line-height: 1.4;">
+      <span leaf="">第三件：出来时起身太猛</span>
+    </h3>
+    <section style="width: 40px;height: 2px;background: #4A5D52;">
+      <span leaf=""><br></span>
+    </section>
+  </section>
+
+<p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;color: #525252;padding: 0 16px;">
+<span leaf="">第三件：浴室里冷，出来时</span>
+<span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">起身太猛</span></span>
+<span leaf="">。浴室里热气腾腾，一开门，冷风一吹，血管一缩一放，血压忽高忽低，最容易出事。起身的时候别急，先在浴缸边坐半分钟，再慢慢站起来。浴室门口再放一块垫子，脚踩上去稳稳当当，心里也踏实。</span>
+</p>
+
+<p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;color: #525252;padding: 0 16px;">
+<span leaf="">浴室里还有一样东西最容易被忽略：</span>
+<span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">地上的水</span></span>
+<span leaf="">。洗完澡出来，脚底沾着水，踩在瓷砖上，一滑就是一跤。王大爷家现在浴室门口铺了两块垫子，一块吸水，一块防滑，踩上去稳稳当当。</span>
+</p>
+
+<p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;color: #525252;padding: 0 16px;">
+<span leaf="">还有两件小事，顺手就能做。第一件，洗澡前先把浴室暖和起来，浴霸开</span>
+<span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">5分钟</span></span>
+<span leaf="">再进去，别一头扎进冷屋子。第二件，浴室门口铺一块防滑垫，地上湿滑，老人摔一跤可不是小事。摔一次，养三个月，谁也耗不起。</span>
+</p>
+
+<p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;color: #525252;padding: 0 16px;">
+<span leaf="">家里最好再备一样东西：</span>
+<span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">一把浴室里的小凳子</span></span>
+<span leaf="">。站着洗久了腿酸，坐着洗，稳当，还省劲。李奶奶家就放了一把塑料小凳子，洗澡的时候坐着搓背，洗完再站起来，脚下不打晃。这把小凳子，是儿子从超市买回来的，花了十几块钱。</span>
+</p>
+
+<p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;color: #525252;padding: 0 16px;">
+<span leaf="">李奶奶现在洗澡，</span>
+<span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">坐着搓背</span></span>
+<span leaf="">，站着冲水，洗完再坐下穿衣服。她说：“坐着洗，脚不打滑，心里也踏实，洗一次澡，跟歇了一回似的。”她现在洗一次澡，要二十多分钟，不慌不忙，洗得舒舒服服。</span>
+</p>
+
+<p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;color: #525252;padding: 0 16px;">
+<span leaf="">儿子上个月回来，在浴室墙上装了两个扶手，一个在门口，一个在浴缸边。王大爷扶着扶手试了试，说：“</span>
+<span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">这东西好</span></span>
+<span leaf="">，站着稳当。”儿子说：“爸，以后洗澡，我在外面守着，你喊一声我就进来。”</span>
+</p>
+
+  <!-- 组件 10 图片 -->
+  <section style="margin: 0 16px 10px;border: 1px solid #E8E8E8;">
+    <section style="margin: 0;overflow: hidden;">
+      <span leaf=""><img src="images/04-3.jpg" style="max-width: 100%;display: block;"></span>
+    </section>
+  </section>
+
+  <!-- 组件 4 章节分割线 -->
+  <section style="padding: 0 16px;">
+    <section style="height: 1px;background: #E8E8E8;margin: 64px 0 0;">
+      <span leaf=""><br></span>
+    </section>
+  </section>
+
+  <!-- 章节标题 -->
+  <section style="margin-top: 64px;margin-bottom: 32px;padding: 0 16px;">
+    <p style="font-size: 10px;color: #4A5D52;font-weight: 600;letter-spacing: 4px;margin: 0 0 10px;text-transform: uppercase;">
+      <span leaf="">∞ · POSTSCRIPT</span>
+    </p>
+    <h3 style="font-family: 'Noto Serif SC', Georgia, 'Times New Roman', serif;font-size: 22px;font-weight: 700;color: #2B2B2B;margin: 0 0 16px;letter-spacing: 0.5px;line-height: 1.4;">
+      <span leaf="">记住这三句话</span>
+    </h3>
+    <section style="width: 40px;height: 2px;background: #4A5D52;">
+      <span leaf=""><br></span>
+    </section>
+  </section>
+
+<p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;color: #525252;padding: 0 16px;">
+<span leaf="">王大爷现在洗澡，门口总站着一个人。老伴在外面隔一会儿喊一声：“</span>
+<span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">老王，还好吧？</span></span>
+<span leaf="">”他应一声：“</span>
+<span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">好着呢。</span></span>
+<span leaf="">”两个人就这么守着，洗了</span>
+<span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">50年</span></span>
+<span leaf="">澡，头一回觉得，洗澡也是个需要人陪的事。</span>
+</p>
+
+<p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;font-weight: 600;color: #2B2B2B;padding: 0 16px;">
+<span leaf="">记住这三句话：水别太烫，时间别太长；肚子别空着，也别刚吃饱；出来别着急，坐一会儿再站起来。三句话，贴在浴室门后头，洗澡前看一眼。洗澡是件小事，可对老人来说，小事做对了，就是大事。你家老人冬天洗澡，有没有自己的讲究？评论区说说你的经验。</span>
+</p>
+
+  <!-- 组件 14 END 结尾分割线 -->
+  <section style="padding: 0 16px;">
+    <section style="text-align: center;margin: 48px 0 40px;">
+      <section style="display: flex;align-items: center;justify-content: center;">
+        <span style="height: 1px;width: 48px;background: #E8E8E8;margin-right: 16px;"></span>
+        <span style="font-size: 10px;color: #A3A3A3;letter-spacing: 4px;font-weight: 400;"><span leaf="">END</span></span>
+        <span style="height: 1px;width: 48px;background: #E8E8E8;margin-left: 16px;"></span>
+      </section>
+    </section>
+  </section>
+
+  <!-- 尾部关注语（居中） -->
+  <section style="padding: 0 16px 40px;">
+    <p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: center;color: #525252;">
+      <span leaf="">关注本的收藏馆，每天一个老故事。</span>
+    </p>
+  </section>
+
+</section>
+  </div>
+</div>
+<script>
+  function gzhShowToast(msg){
+    var t=document.getElementById('gzhToast');
+    t.textContent=msg;t.classList.add('show');
+    clearTimeout(t._timer);
+    t._timer=setTimeout(function(){t.classList.remove('show');},2800);
+  }
+  function gzhCopy(){
+    var el=document.getElementById('gzh-content');
+    var html=el.innerHTML;
+    var text=el.innerText;
+    var btn=document.getElementById('gzhCopyBtn');
+    var ok=false;
+    var handler=null;
+    var ta=document.createElement('textarea');
+    try{
+      // Write the original HTML directly to avoid browser range serialization
+      // injecting values such as text-align:start into the copied markup.
+      handler=function(e){
+        if(!e.clipboardData)return;
+        e.clipboardData.setData('text/html',html);
+        e.clipboardData.setData('text/plain',text);
+        e.preventDefault();
+      };
+      document.addEventListener('copy',handler,{once:true});
+      ta.value=text;
+      ta.setAttribute('readonly','');
+      ta.style.position='fixed';
+      ta.style.left='-9999px';
+      ta.style.top='0';
+      document.body.appendChild(ta);
+      ta.focus();
+      ta.select();
+      ok=document.execCommand('copy');
+    }catch(e){
+      ok=false;
+    }finally{
+      if(ta.parentNode)ta.parentNode.removeChild(ta);
+      if(handler)document.removeEventListener('copy',handler);
+    }
+    if(ok){
+      gzhShowToast('✅ 已复制！去公众号编辑器按 Ctrl/⌘+V 粘贴即可');
+      var old=btn.textContent;btn.textContent='✅ 已复制';
+      setTimeout(function(){btn.textContent=old;},2200);
+    }else{
+      gzhShowToast('⚠ 浏览器阻止复制，请换 Edge/Chrome 后重试');
+    }
+  }
+</script>
+</body>
+</html>

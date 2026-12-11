@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2026-12-12-03-zen · 公众号排版预览</title>
+<style>
+  body{margin:0;background:#eef0f2;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif;-webkit-text-size-adjust:100%;}
+  .gzh-toolbar{position:fixed;top:0;left:0;right:0;height:54px;background:#ffffff;box-shadow:0 1px 10px rgba(0,0,0,.08);display:flex;align-items:center;justify-content:space-between;padding:0 16px;z-index:99;}
+  .gzh-hint{font-size:13px;color:#6b7280;line-height:1.4;}
+  .gzh-hint b{color:#111827;}
+  .gzh-copy{background:#059669;color:#fff;border:0;border-radius:9px;padding:10px 20px;font-size:14px;font-weight:700;cursor:pointer;box-shadow:0 3px 10px rgba(5,150,105,.28);white-space:nowrap;transition:transform .08s,background .15s;}
+  .gzh-copy:hover{background:#047857;}
+  .gzh-copy:active{transform:translateY(1px);}
+  .gzh-toast{position:fixed;top:66px;left:50%;transform:translateX(-50%);background:#111827;color:#fff;padding:11px 20px;border-radius:10px;font-size:14px;font-weight:600;opacity:0;pointer-events:none;transition:opacity .25s;z-index:100;box-shadow:0 6px 20px rgba(0,0,0,.25);max-width:88vw;text-align:center;}
+  .gzh-toast.show{opacity:1;}
+  .gzh-stage{max-width:700px;margin:78px auto 64px;padding:0 8px;}
+  @media(max-width:520px){.gzh-hint{max-width:150px;}}
+</style>
+</head>
+<body>
+<div class="gzh-toolbar">
+  <span class="gzh-hint">👇 下方是排版效果 · 点右侧 <b>复制</b> 直接粘到公众号</span>
+  <button class="gzh-copy" id="gzhCopyBtn" onclick="gzhCopy()">📋 复制到公众号</button>
+</div>
+<div class="gzh-toast" id="gzhToast"></div>
+<div class="gzh-stage">
+  <div id="gzh-content">
+<section style="max-width: 677px;margin: 0 auto;background: #FFFFFF;font-family: -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;color: #525252;line-height: 1.9;letter-spacing: 0.3px;overflow-x: hidden;">
+
+  <!-- 组件 2 开头引言卡片 -->
+  <section style="margin: 32px 16px 48px;padding: 40px 24px;border-top: 1px solid #E8E8E8;border-bottom: 1px solid #E8E8E8;text-align: center;">
+    <p style="font-family: 'Noto Serif SC', Georgia, 'Times New Roman', serif;font-size: 19px;font-weight: 600;color: #2B2B2B;margin: 0 0 28px;line-height: 1.85;letter-spacing: 0.8px;">
+      <span leaf="">井认人，人也认井。</span>
+    </p>
+    <p style="font-size: 12px;color: #A3A3A3;margin: 0;letter-spacing: 1.5px;">
+      <span leaf="">—— 本的收藏馆</span>
+    </p>
+  </section>
+
+  <!-- 组件 3 前言导读区域（极简目录） -->
+  <section style="padding: 0 16px 48px;">
+    <p style="font-size: 11px;color: #A3A3A3;margin: 0 0 20px;letter-spacing: 2px;text-transform: uppercase;">
+      <span leaf="">本文脉络</span>
+    </p>
+    <section style="border-top: 1px solid #E8E8E8;">
+      <section style="display: flex;">
+        <section style="flex: 1;padding: 18px 12px 18px 0;border-bottom: 1px solid #E8E8E8;border-right: 1px solid #E8E8E8;margin-right: 16px;">
+          <p style="font-size: 11px;color: #4A5D52;font-weight: 600;margin: 0 0 6px;letter-spacing: 1px;"><span leaf="">01</span></p>
+          <p style="font-size: 13px;color: #2B2B2B;margin: 0;font-weight: 500;line-height: 1.5;"><span leaf="">打井</span></p>
+        </section>
+        <section style="flex: 1;padding: 18px 12px 18px 0;border-bottom: 1px solid #E8E8E8;border-right: 1px solid #E8E8E8;margin-right: 16px;">
+          <p style="font-size: 11px;color: #4A5D52;font-weight: 600;margin: 0 0 6px;letter-spacing: 1px;"><span leaf="">02</span></p>
+          <p style="font-size: 13px;color: #2B2B2B;margin: 0;font-weight: 500;line-height: 1.5;"><span leaf="">封井</span></p>
+        </section>
+        <section style="flex: 1;padding: 18px 0 18px 0;border-bottom: 1px solid #E8E8E8;">
+          <p style="font-size: 11px;color: #4A5D52;font-weight: 600;margin: 0 0 6px;letter-spacing: 1px;"><span leaf="">03</span></p>
+          <p style="font-size: 13px;color: #2B2B2B;margin: 0;font-weight: 500;line-height: 1.5;"><span leaf="">救人</span></p>
+        </section>
+      </section>
+    </section>
+  </section>
+
+  <!-- 组件 8c 极细线旁注 -->
+  <section style="border-left: 1px solid #E8E8E8;padding: 8px 16px;margin: 0 16px 28px;">
+    <p style="font-size: 13px;color: #A3A3A3;margin: 0;line-height: 1.9;text-align: justify;font-style: italic;">
+      <span leaf="">（根据民间传说改编）</span>
+    </p>
+  </section>
+
+  <!-- 组件 4 章节分割线 -->
+  <section style="padding: 0 16px;">
+    <section style="height: 1px;background: #E8E8E8;margin: 64px 0 0;">
+      <span leaf=""><br></span>
+    </section>
+  </section>
+
+  <!-- 章节标题 -->
+  <section style="margin-top: 64px;margin-bottom: 32px;padding: 0 16px;">
+    <p style="font-size: 10px;color: #4A5D52;font-weight: 600;letter-spacing: 4px;margin: 0 0 10px;text-transform: uppercase;">
+      <span leaf="">01 · THE WELL</span>
+    </p>
+    <h3 style="font-family: 'Noto Serif SC', Georgia, 'Times New Roman', serif;font-size: 22px;font-weight: 700;color: #2B2B2B;margin: 0 0 16px;letter-spacing: 0.5px;line-height: 1.4;">
+      <span leaf="">1905年，村里打了一口井</span>
+    </h3>
+    <section style="width: 40px;height: 2px;background: #4A5D52;">
+      <span leaf=""><br></span>
+    </section>
+  </section>
+
+<p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;color: #525252;padding: 0 16px;">
+<span leaf="">村口那口老井，打了</span>
+<span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">120年</span></span>
+<span leaf="">。井沿的青石板被绳子磨出了一道深沟，沟里嵌着黑泥，洗都洗不掉。村里人说，这口井会“</span>
+<span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">认人</span></span>
+<span leaf="">”——心善的人来打水，桶桶都满；心歪的人来打水，桶到井底就翻。</span>
+</p>
+
+<p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;color: #525252;padding: 0 16px;">
+<span leaf="">井是</span>
+<span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">1905年</span></span>
+<span leaf="">打的。那年大旱，全村</span>
+<span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">72户人</span></span>
+<span leaf="">家的井都干了，只有村口这块洼地还冒着潮气。村里凑了钱，请了三个打井师傅，挖了整整两个月，挖到地下三丈，才见了水。村里凑的钱，是各家各户凑的，有钱的出钱，没钱的出粮。</span>
+</p>
+
+<p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;color: #525252;padding: 0 16px;">
+<span leaf="">打井那两个月，村里人</span>
+<span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">轮流给师傅送饭</span></span>
+<span leaf="">。谁家做了白面馍，就往井边送一篮；谁家杀了鸡，就往井边端一碗。两个月下来，三个师傅走的时候，一人带走了一双新布鞋，是村里人连夜赶出来的。</span>
+</p>
+
+<p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;color: #525252;padding: 0 16px;">
+<span leaf="">井打好的那天，全村人都来了。老村长舀起第一瓢水，喝了一口，说：“</span>
+<span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">甜。</span></span>
+<span leaf="">”那瓢水传了一圈，</span>
+<span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">72户人</span></span>
+<span leaf="">家，一人一口，都说甜。从那天起，这口井就是全村的命。打井的师傅走之前，留了一句话：“</span>
+<span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">这口井打在龙脉上</span></span>
+<span leaf="">，水是甜的，可水再甜，也得人心齐才守得住。”老村长把这句话记了一辈子，逢年过节就跟村里人念一遍。</span>
+</p>
+
+<p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;color: #525252;padding: 0 16px;">
+<span leaf="">井打好的头一担水，是老村长挑的。他挑着水往回走，全村的孩子跟在后头，喊着：“</span>
+<span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">有水了，有水了！</span></span>
+<span leaf="">”那天晚上，各家各户都烧了一锅开水，喝上了井水泡的茶。孩子们喊了一路，嗓子都喊哑了，还是舍不得回家。</span>
+</p>
+
+  <!-- 组件 10 图片 -->
+  <section style="margin: 0 16px 10px;border: 1px solid #E8E8E8;">
+    <section style="margin: 0;overflow: hidden;">
+      <span leaf=""><img src="images/03-1.jpg" style="max-width: 100%;display: block;"></span>
+    </section>
+  </section>
+
+<p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;color: #525252;padding: 0 16px;">
+<span leaf="">打水有规矩：天不亮就排队，一家一担，谁也不许多打。井绳是村里公用的，一年换一根，换绳子的钱，各家摊。张老汉守了这口井</span>
+<span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">40年</span></span>
+<span leaf="">，每天天不亮就起来，先把井台扫干净，再把辘轳抹一遍油。</span>
+</p>
+
+  <!-- 组件 4 章节分割线 -->
+  <section style="padding: 0 16px;">
+    <section style="height: 1px;background: #E8E8E8;margin: 64px 0 0;">
+      <span leaf=""><br></span>
+    </section>
+  </section>
+
+  <!-- 章节标题 -->
+  <section style="margin-top: 64px;margin-bottom: 32px;padding: 0 16px;">
+    <p style="font-size: 10px;color: #4A5D52;font-weight: 600;letter-spacing: 4px;margin: 0 0 10px;text-transform: uppercase;">
+      <span leaf="">02 · THE SEAL</span>
+    </p>
+    <h3 style="font-family: 'Noto Serif SC', Georgia, 'Times New Roman', serif;font-size: 22px;font-weight: 700;color: #2B2B2B;margin: 0 0 16px;letter-spacing: 0.5px;line-height: 1.4;">
+      <span leaf="">县老爷要把井圈起来</span>
+    </h3>
+    <section style="width: 40px;height: 2px;background: #4A5D52;">
+      <span leaf=""><br></span>
+    </section>
+  </section>
+
+<p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;color: #525252;padding: 0 16px;">
+<span leaf="">村里人都说，张老汉是井认的第一个人。有一年冬天，井台结了冰，张老汉滑了一跤，摔断了腿，可他第二天还是拄着拐杖来了，说：“</span>
+<span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">井不能没人守</span></span>
+<span leaf="">，人心散了，水就浑了。”他拄着拐杖，站在井台边，谁来打水，他都先看一眼，再点点头。</span>
+</p>
+
+<p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;color: #525252;padding: 0 16px;">
+<span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">1905年</span></span>
+<span leaf="">往后，井“</span>
+<span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">认人</span></span>
+<span leaf="">”的说法越传越神。村东头的财主儿子来打水，桶刚到井底，绳子就断了，桶沉了下去。再打一桶，又翻了。连着三回，桶桶都翻。财主儿子骂了一句，转身走了。</span>
+</p>
+
+<p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;color: #525252;padding: 0 16px;">
+<span leaf="">同一天，张老汉来打水，绳子稳稳的，桶下去满满一桶，提上来一滴都没洒。村里人说：“</span>
+<span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">井认人，认的就是心。</span></span>
+<span leaf="">”财主儿子那天刚克扣了长工的工钱，井不给他水喝。村里人你看看我，我看看你，谁也没说话，都等着看井怎么说。</span>
+</p>
+
+  <!-- 组件 10 图片 -->
+  <section style="margin: 0 16px 10px;border: 1px solid #E8E8E8;">
+    <section style="margin: 0;overflow: hidden;">
+      <span leaf=""><img src="images/03-2.jpg" style="max-width: 100%;display: block;"></span>
+    </section>
+  </section>
+
+<p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;color: #525252;padding: 0 16px;">
+<span leaf="">到了民国年间，县里来了一个新老爷，听说这口井的水甜，要</span>
+<span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">把井圈起来</span></span>
+<span leaf="">，收水钱。一担水收两文钱，不交钱不让打。告示贴在井台边的槐树上，全村人都炸了。告示是用毛笔写的，字写得歪歪扭扭，可村里人人人都看懂了。</span>
+</p>
+
+<p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;color: #525252;padding: 0 16px;">
+<span leaf="">告示贴出来的那天，井台边围了几十口人。你一言我一语，有人说：“</span>
+<span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">一担水两文钱</span></span>
+<span leaf="">，一家一天一担，一个月就是</span>
+<span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">60</span></span>
+<span leaf="">文，喝得起吗？”有人说：“</span>
+<span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">井是全村人凑钱打的</span></span>
+<span leaf="">，凭啥他来收钱？”</span>
+</p>
+
+<p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;color: #525252;padding: 0 16px;">
+<span leaf="">老村长带着人去县里说理，县老爷摆摆手：“</span>
+<span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">这井在我管的县里</span></span>
+<span leaf="">，水就是我的。”老村长回来，坐在井台上抽了一夜的旱烟，第二天一早，召集全村人：井是大家的，谁也不许交钱。</span>
+</p>
+
+<p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;color: #525252;padding: 0 16px;">
+<span leaf="">县老爷派人来封井，铁链子刚套上辘轳，村里人就围了上来，里三层外三层。张老汉站在最前面，拄着拐杖，说：“</span>
+<span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">这井打了40年</span></span>
+<span leaf="">，喝的是全村人的水，你封得住井，封不住人心。”</span>
+</p>
+
+  <!-- 组件 4 章节分割线 -->
+  <section style="padding: 0 16px;">
+    <section style="height: 1px;background: #E8E8E8;margin: 64px 0 0;">
+      <span leaf=""><br></span>
+    </section>
+  </section>
+
+  <!-- 章节标题 -->
+  <section style="margin-top: 64px;margin-bottom: 32px;padding: 0 16px;">
+    <p style="font-size: 10px;color: #4A5D52;font-weight: 600;letter-spacing: 4px;margin: 0 0 10px;text-transform: uppercase;">
+      <span leaf="">03 · THE RESCUE</span>
+    </p>
+    <h3 style="font-family: 'Noto Serif SC', Georgia, 'Times New Roman', serif;font-size: 22px;font-weight: 700;color: #2B2B2B;margin: 0 0 16px;letter-spacing: 0.5px;line-height: 1.4;">
+      <span leaf="">井绳救上来的孩子</span>
+    </h3>
+    <section style="width: 40px;height: 2px;background: #4A5D52;">
+      <span leaf=""><br></span>
+    </section>
+  </section>
+
+<p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;color: #525252;padding: 0 16px;">
+<span leaf="">就在两边僵住的时候，县老爷的儿子跑来玩，一脚踩空，掉进了井里。井口窄，孩子扒着井沿哭。县老爷吓得脸都白了，喊：“快救人！谁救上来，赏</span>
+<span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">50块</span></span>
+<span leaf="">大洋！”井口窄得只容一个人下去，孩子扒着井沿，小手都抠出了血。</span>
+</p>
+
+<p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;color: #525252;padding: 0 16px;">
+<span leaf="">张老汉二话没说，</span>
+<span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">抓起井绳就往下放</span></span>
+<span leaf="">。绳子一头拴在辘轳上，一头拴在他腰上，他顺着井壁一点一点往下挪，井壁上的青苔滑得站不住脚，他的手磨出了血，还是把孩子托了上来。孩子被托上来的时候，井台边围满了人，谁也没出声。县老爷抱着儿子，浑身都在抖。张老汉坐在井台上，喘着粗气，手上全是血，井绳还拴在腰上没解下来。</span>
+</p>
+
+  <!-- 组件 10 图片 -->
+  <section style="margin: 0 16px 10px;border: 1px solid #E8E8E8;">
+    <section style="margin: 0;overflow: hidden;">
+      <span leaf=""><img src="images/03-3.jpg" style="max-width: 100%;display: block;"></span>
+    </section>
+  </section>
+
+<p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;color: #525252;padding: 0 16px;">
+<span leaf="">孩子上来的时候，全身都湿透了，哭得直打嗝。县老爷抱着儿子，扑通一声给张老汉跪下了。张老汉把他扶起来，说：“</span>
+<span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">井水是甜的</span></span>
+<span leaf="">，人心也是甜的。你儿子掉下去，全村人都会救，这就是井教我们的道理。”</span>
+</p>
+
+<p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;color: #525252;padding: 0 16px;">
+<span leaf="">第二天，县老爷亲自来拆了封井的铁链子，还送来一块匾，上面写着四个字：“</span>
+<span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">饮水思源</span></span>
+<span leaf="">”。他说：“这口井，我不圈了，往后谁来打水，我都不管。”那块匾挂在井台边的槐树上，挂了几十年。后来槐树枯了，匾挪进了祠堂，再后来，祠堂拆了，匾不知去向。可“</span>
+<span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">饮水思源</span></span>
+<span leaf="">”四个字，村里人人会背，小孩子都会写。</span>
+</p>
+
+<p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;color: #525252;padding: 0 16px;">
+<span leaf="">井又回到了村里人手里。张老汉守着井，一守就是</span>
+<span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">40年</span></span>
+<span leaf="">。他走的那年，全村人给他送葬，队伍从村口排到村尾，井台上摆着他用了</span>
+<span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">40年</span></span>
+<span leaf="">的那根井绳，绳头上打着一个结。送葬的队伍走了半个村子，锣鼓没敲，谁也没说话，只听见脚步声。</span>
+</p>
+
+  <!-- 组件 4 章节分割线 -->
+  <section style="padding: 0 16px;">
+    <section style="height: 1px;background: #E8E8E8;margin: 64px 0 0;">
+      <span leaf=""><br></span>
+    </section>
+  </section>
+
+  <!-- 章节标题 -->
+  <section style="margin-top: 64px;margin-bottom: 32px;padding: 0 16px;">
+    <p style="font-size: 10px;color: #4A5D52;font-weight: 600;letter-spacing: 4px;margin: 0 0 10px;text-transform: uppercase;">
+      <span leaf="">∞ · POSTSCRIPT</span>
+    </p>
+    <h3 style="font-family: 'Noto Serif SC', Georgia, 'Times New Roman', serif;font-size: 22px;font-weight: 700;color: #2B2B2B;margin: 0 0 16px;letter-spacing: 0.5px;line-height: 1.4;">
+      <span leaf="">饮水思源</span>
+    </h3>
+    <section style="width: 40px;height: 2px;background: #4A5D52;">
+      <span leaf=""><br></span>
+    </section>
+  </section>
+
+<p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;color: #525252;padding: 0 16px;">
+<span leaf="">张老汉走后，</span>
+<span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">守井的活交给了他的儿子</span></span>
+<span leaf="">。儿子每天天不亮就起来，先把井台扫干净，再把辘轳抹一遍油，跟他爹当年一模一样。井绳一年换一根，换绳子的钱，还是各家摊。他爹当年咋守的井，他就咋守，一点没走样。</span>
+</p>
+
+<p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;color: #525252;padding: 0 16px;">
+<span leaf="">现在，村里家家都通了自来水，可那口老井还在。井沿的青石板还在，辘轳还在，井绳换了一根又一根。村里人说，</span>
+<span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">井还在，人心就还在</span></span>
+<span leaf="">。逢年过节，村里人还会去井边看看，舀一瓢水，喝一口，说一声：还是这个味儿。</span>
+</p>
+
+  <!-- 组件 8a 居中衬线金句 -->
+  <section style="margin: 40px 16px;padding: 36px 20px;border-top: 1px solid #E8E8E8;border-bottom: 1px solid #E8E8E8;text-align: center;">
+    <p style="font-family: 'Noto Serif SC', Georgia, 'Times New Roman', serif;font-size: 17px;font-weight: 600;color: #2B2B2B;margin: 0;line-height: 1.9;letter-spacing: 0.8px;">
+      <span leaf="">「一口井养活一个村，靠的不是水多，是人心齐。井认人，人也认井。」</span>
+    </p>
+  </section>
+
+<p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;font-weight: 600;color: #2B2B2B;padding: 0 16px;">
+<span leaf="">你们村里有没有一口这样的老井？或者一个传了好几代的老物件？评论区说说你的经历，讲出来，让更多人听听老辈子的故事。老辈子的故事，讲给年轻人听，也让他们知道，村里的水是甜的，人心也是甜的。</span>
+</p>
+
+  <!-- 组件 14 END 结尾分割线 -->
+  <section style="padding: 0 16px;">
+    <section style="text-align: center;margin: 48px 0 40px;">
+      <section style="display: flex;align-items: center;justify-content: center;">
+        <span style="height: 1px;width: 48px;background: #E8E8E8;margin-right: 16px;"></span>
+        <span style="font-size: 10px;color: #A3A3A3;letter-spacing: 4px;font-weight: 400;"><span leaf="">END</span></span>
+        <span style="height: 1px;width: 48px;background: #E8E8E8;margin-left: 16px;"></span>
+      </section>
+    </section>
+  </section>
+
+  <!-- 尾部关注语（居中） -->
+  <section style="padding: 0 16px 40px;">
+    <p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: center;color: #525252;">
+      <span leaf="">关注本的收藏馆，每天一个老故事。</span>
+    </p>
+  </section>
+
+</section>
+  </div>
+</div>
+<script>
+  function gzhShowToast(msg){
+    var t=document.getElementById('gzhToast');
+    t.textContent=msg;t.classList.add('show');
+    clearTimeout(t._timer);
+    t._timer=setTimeout(function(){t.classList.remove('show');},2800);
+  }
+  function gzhCopy(){
+    var el=document.getElementById('gzh-content');
+    var html=el.innerHTML;
+    var text=el.innerText;
+    var btn=document.getElementById('gzhCopyBtn');
+    var ok=false;
+    var handler=null;
+    var ta=document.createElement('textarea');
+    try{
+      // Write the original HTML directly to avoid browser range serialization
+      // injecting values such as text-align:start into the copied markup.
+      handler=function(e){
+        if(!e.clipboardData)return;
+        e.clipboardData.setData('text/html',html);
+        e.clipboardData.setData('text/plain',text);
+        e.preventDefault();
+      };
+      document.addEventListener('copy',handler,{once:true});
+      ta.value=text;
+      ta.setAttribute('readonly','');
+      ta.style.position='fixed';
+      ta.style.left='-9999px';
+      ta.style.top='0';
+      document.body.appendChild(ta);
+      ta.focus();
+      ta.select();
+      ok=document.execCommand('copy');
+    }catch(e){
+      ok=false;
+    }finally{
+      if(ta.parentNode)ta.parentNode.removeChild(ta);
+      if(handler)document.removeEventListener('copy',handler);
+    }
+    if(ok){
+      gzhShowToast('✅ 已复制！去公众号编辑器按 Ctrl/⌘+V 粘贴即可');
+      var old=btn.textContent;btn.textContent='✅ 已复制';
+      setTimeout(function(){btn.textContent=old;},2200);
+    }else{
+      gzhShowToast('⚠ 浏览器阻止复制，请换 Edge/Chrome 后重试');
+    }
+  }
+</script>
+</body>
+</html>

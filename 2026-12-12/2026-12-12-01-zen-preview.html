@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2026-12-12-01-zen · 公众号排版预览</title>
+<style>
+  body{margin:0;background:#eef0f2;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif;-webkit-text-size-adjust:100%;}
+  .gzh-toolbar{position:fixed;top:0;left:0;right:0;height:54px;background:#ffffff;box-shadow:0 1px 10px rgba(0,0,0,.08);display:flex;align-items:center;justify-content:space-between;padding:0 16px;z-index:99;}
+  .gzh-hint{font-size:13px;color:#6b7280;line-height:1.4;}
+  .gzh-hint b{color:#111827;}
+  .gzh-copy{background:#059669;color:#fff;border:0;border-radius:9px;padding:10px 20px;font-size:14px;font-weight:700;cursor:pointer;box-shadow:0 3px 10px rgba(5,150,105,.28);white-space:nowrap;transition:transform .08s,background .15s;}
+  .gzh-copy:hover{background:#047857;}
+  .gzh-copy:active{transform:translateY(1px);}
+  .gzh-toast{position:fixed;top:66px;left:50%;transform:translateX(-50%);background:#111827;color:#fff;padding:11px 20px;border-radius:10px;font-size:14px;font-weight:600;opacity:0;pointer-events:none;transition:opacity .25s;z-index:100;box-shadow:0 6px 20px rgba(0,0,0,.25);max-width:88vw;text-align:center;}
+  .gzh-toast.show{opacity:1;}
+  .gzh-stage{max-width:700px;margin:78px auto 64px;padding:0 8px;}
+  @media(max-width:520px){.gzh-hint{max-width:150px;}}
+</style>
+</head>
+<body>
+<div class="gzh-toolbar">
+  <span class="gzh-hint">👇 下方是排版效果 · 点右侧 <b>复制</b> 直接粘到公众号</span>
+  <button class="gzh-copy" id="gzhCopyBtn" onclick="gzhCopy()">📋 复制到公众号</button>
+</div>
+<div class="gzh-toast" id="gzhToast"></div>
+<div class="gzh-stage">
+  <div id="gzh-content">
+<section style="max-width: 677px;margin: 0 auto;background: #FFFFFF;font-family: -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;color: #525252;line-height: 1.9;letter-spacing: 0.3px;overflow-x: hidden;">
+
+  <!-- 组件 2 开头引言卡片 -->
+  <section style="margin: 32px 16px 48px;padding: 40px 24px;border-top: 1px solid #E8E8E8;border-bottom: 1px solid #E8E8E8;text-align: center;">
+    <p style="font-family: 'Noto Serif SC', Georgia, 'Times New Roman', serif;font-size: 19px;font-weight: 600;color: #2B2B2B;margin: 0 0 28px;line-height: 1.85;letter-spacing: 0.8px;">
+      <span leaf="">不听、不信、不转账，核实了再办。</span>
+    </p>
+    <p style="font-size: 12px;color: #A3A3A3;margin: 0;letter-spacing: 1.5px;">
+      <span leaf="">—— 本的收藏馆</span>
+    </p>
+  </section>
+
+  <!-- 组件 3 前言导读区域（极简目录） -->
+  <section style="padding: 0 16px 48px;">
+    <p style="font-size: 11px;color: #A3A3A3;margin: 0 0 20px;letter-spacing: 2px;text-transform: uppercase;">
+      <span leaf="">本文脉络</span>
+    </p>
+    <section style="border-top: 1px solid #E8E8E8;">
+      <section style="display: flex;">
+        <section style="flex: 1;padding: 18px 12px 18px 0;border-bottom: 1px solid #E8E8E8;border-right: 1px solid #E8E8E8;margin-right: 16px;">
+          <p style="font-size: 11px;color: #4A5D52;font-weight: 600;margin: 0 0 6px;letter-spacing: 1px;"><span leaf="">01</span></p>
+          <p style="font-size: 13px;color: #2B2B2B;margin: 0;font-weight: 500;line-height: 1.5;"><span leaf="">骗子的电话</span></p>
+        </section>
+        <section style="flex: 1;padding: 18px 12px 18px 0;border-bottom: 1px solid #E8E8E8;border-right: 1px solid #E8E8E8;margin-right: 16px;">
+          <p style="font-size: 11px;color: #4A5D52;font-weight: 600;margin: 0 0 6px;letter-spacing: 1px;"><span leaf="">02</span></p>
+          <p style="font-size: 13px;color: #2B2B2B;margin: 0;font-weight: 500;line-height: 1.5;"><span leaf="">银行门口</span></p>
+        </section>
+        <section style="flex: 1;padding: 18px 0 18px 0;border-bottom: 1px solid #E8E8E8;">
+          <p style="font-size: 11px;color: #4A5D52;font-weight: 600;margin: 0 0 6px;letter-spacing: 1px;"><span leaf="">03</span></p>
+          <p style="font-size: 13px;color: #2B2B2B;margin: 0;font-weight: 500;line-height: 1.5;"><span leaf="">四个办法</span></p>
+        </section>
+      </section>
+    </section>
+  </section>
+
+  <!-- 组件 4 章节分割线 -->
+  <section style="padding: 0 16px;">
+    <section style="height: 1px;background: #E8E8E8;margin: 64px 0 0;">
+      <span leaf=""><br></span>
+    </section>
+  </section>
+
+  <!-- 章节标题 -->
+  <section style="margin-top: 64px;margin-bottom: 32px;padding: 0 16px;">
+    <p style="font-size: 10px;color: #4A5D52;font-weight: 600;letter-spacing: 4px;margin: 0 0 10px;text-transform: uppercase;">
+      <span leaf="">01 · THE CALL</span>
+    </p>
+    <h3 style="font-family: 'Noto Serif SC', Georgia, 'Times New Roman', serif;font-size: 22px;font-weight: 700;color: #2B2B2B;margin: 0 0 16px;letter-spacing: 0.5px;line-height: 1.4;">
+      <span leaf="">一通公安局的电话</span>
+    </h3>
+    <section style="width: 40px;height: 2px;background: #4A5D52;">
+      <span leaf=""><br></span>
+    </section>
+  </section>
+
+<p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;color: #525252;padding: 0 16px;">
+<span leaf="">“李建国，你涉嫌一起洗钱案，马上把</span>
+<span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">5万6千块</span></span>
+<span leaf="">转到安全账户，不然明天就上门抓人！”电话那头的人报出他的名字、身份证号，连他上个月刚取的养老金数额都说得一清二楚。</span>
+<span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">65岁</span></span>
+<span leaf="">的李建国攥着手机，站在菜市场门口，腿一下子就软了。</span>
+</p>
+
+<p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;color: #525252;padding: 0 16px;">
+<span leaf="">李建国是独居老人，</span>
+<span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">老伴走了三年</span></span>
+<span leaf="">，儿子在广州打工，一年回来一次。电话是上午9点打来的，对方自称是市公安局的，工号、警号报得清清楚楚，还说案子已经立案，通缉令都下来了。</span>
+</p>
+
+<p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;color: #525252;padding: 0 16px;">
+<span leaf="">对方说，案子涉密，不能告诉任何人，包括儿子。李建国问了一句：“</span>
+<span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">我没洗过钱啊</span></span>
+<span leaf="">。”对方冷笑一声：“你没洗，你的身份证被别人拿去洗了。你现在只有配合调查，才能证明清白。”</span>
+</p>
+
+<p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;color: #525252;padding: 0 16px;">
+<span leaf="">电话转给一个“</span>
+<span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">检察官</span></span>
+<span leaf="">”，声音更严厉：限你两个小时内，把卡里的</span>
+<span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">5万6千块</span></span>
+<span leaf="">转到“</span>
+<span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">安全账户</span></span>
+<span leaf="">”核查，核查完了就退回来。超过时间，账户冻结，人也要带走。对方还交代：去银行就说给儿子汇钱买房，一个字也别提公安局。</span>
+</p>
+
+<p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;color: #525252;padding: 0 16px;">
+<span leaf="">对方发来一张照片：红头文件，盖着红章，上面写着李建国的名字，下面还有“</span>
+<span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">刑事拘传令</span></span>
+<span leaf="">”几个字。李建国的手抖起来，照片里的字一个一个往眼睛里扎。菜市场门口人来人往，李建国站在原地，菜篮子掉在地上，青菜撒了一地也没顾上捡。卖菜的大姐喊了他两声，他没听见，耳朵里只剩下电话里那句“</span>
+<span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">明天就上门抓人</span></span>
+<span leaf="">”。</span>
+</p>
+
+  <!-- 组件 10 图片 -->
+  <section style="margin: 0 16px 10px;border: 1px solid #E8E8E8;">
+    <section style="margin: 0;overflow: hidden;">
+      <span leaf=""><img src="images/01-1.jpg" style="max-width: 100%;display: block;"></span>
+    </section>
+  </section>
+
+  <!-- 组件 4 章节分割线 -->
+  <section style="padding: 0 16px;">
+    <section style="height: 1px;background: #E8E8E8;margin: 64px 0 0;">
+      <span leaf=""><br></span>
+    </section>
+  </section>
+
+  <!-- 章节标题 -->
+  <section style="margin-top: 64px;margin-bottom: 32px;padding: 0 16px;">
+    <p style="font-size: 10px;color: #4A5D52;font-weight: 600;letter-spacing: 4px;margin: 0 0 10px;text-transform: uppercase;">
+      <span leaf="">02 · THE BANK</span>
+    </p>
+    <h3 style="font-family: 'Noto Serif SC', Georgia, 'Times New Roman', serif;font-size: 22px;font-weight: 700;color: #2B2B2B;margin: 0 0 16px;letter-spacing: 0.5px;line-height: 1.4;">
+      <span leaf="">银行门口那十分钟</span>
+    </h3>
+    <section style="width: 40px;height: 2px;background: #4A5D52;">
+      <span leaf=""><br></span>
+    </section>
+  </section>
+
+<p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;color: #525252;padding: 0 16px;">
+<span leaf="">李建国骑上自行车就往银行赶，半路上，他想起儿子说过的话：“</span>
+<span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">爸，公安局不会打电话让转钱。</span></span>
+<span leaf="">”他摇摇头，又把这句话甩到脑后——对方连他身份证号都知道，还能有假？自行车蹬得飞快，链条哗啦哗啦响，路边的人都回头看他。</span>
+</p>
+
+<p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;color: #525252;padding: 0 16px;">
+<span leaf="">到了银行，他把存折递给柜员：“</span>
+<span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">取5万6</span></span>
+<span leaf="">，急用。”柜员是个年轻姑娘，抬头看了他一眼，问了一句：“</span>
+<span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">大爷，取这么多钱干啥用？</span></span>
+<span leaf="">”李建国按对方教的话说：“</span>
+<span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">给我儿子汇过去</span></span>
+<span leaf="">，他在外地买房。”</span>
+</p>
+
+<p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;color: #525252;padding: 0 16px;">
+<span leaf="">柜员多看了他两眼，又问：“</span>
+<span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">您儿子叫啥</span></span>
+<span leaf="">？买房咋不直接转给他？”李建国答不上来，额头上冒了汗，手心也潮了。柜员放下存折，说：“大爷，您先坐会儿，我去请我们经理。”柜员的声音放轻了，像是怕惊着他。</span>
+</p>
+
+  <!-- 组件 10 图片 -->
+  <section style="margin: 0 16px 10px;border: 1px solid #E8E8E8;">
+    <section style="margin: 0;overflow: hidden;">
+      <span leaf=""><img src="images/01-2.jpg" style="max-width: 100%;display: block;"></span>
+    </section>
+  </section>
+
+<p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;color: #525252;padding: 0 16px;">
+<span leaf="">李建国慌了，对方在电话里交代过：银行的人要是多问，就说家里急事，千万别提公安局。他的手机又响了，是“</span>
+<span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">检察官</span></span>
+<span leaf="">”打来的：“</span>
+<span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">怎么还没转</span></span>
+<span leaf="">？时间不多了，再拖就直接抓人！”</span>
+</p>
+
+<p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;color: #525252;padding: 0 16px;">
+<span leaf="">就在这时，李建国兜里的手机震了一下，是儿子发来的微信：“爸，天冷了，记得加衣服，钱不够了跟我说。”李建国盯着这行字，眼睛一下子红了。他想起老伴在世时常说的一句话：“</span>
+<span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">天上没有掉馅饼的</span></span>
+<span leaf="">，地上也没有白长的便宜。”他深吸一口气，把电话挂了，转身对柜员说：“姑娘，我不取了。这钱，我差点送给骗子了。”</span>
+</p>
+
+<p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;color: #525252;padding: 0 16px;">
+<span leaf="">他走出银行，坐在门口的台阶上，缓了好一会儿。存折在他手里攥出了汗，存折皮都潮了。他想起老伴走之前说的话：“</span>
+<span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">钱是攒下的</span></span>
+<span leaf="">，命是自己的，钱没了还能再攒，人没了就啥都没了。”</span>
+</p>
+
+  <!-- 组件 10 图片 -->
+  <section style="margin: 0 16px 10px;border: 1px solid #E8E8E8;">
+    <section style="margin: 0;overflow: hidden;">
+      <span leaf=""><img src="images/01-3.jpg" style="max-width: 100%;display: block;"></span>
+    </section>
+  </section>
+
+  <!-- 组件 4 章节分割线 -->
+  <section style="padding: 0 16px;">
+    <section style="height: 1px;background: #E8E8E8;margin: 64px 0 0;">
+      <span leaf=""><br></span>
+    </section>
+  </section>
+
+  <!-- 章节标题 -->
+  <section style="margin-top: 64px;margin-bottom: 32px;padding: 0 16px;">
+    <p style="font-size: 10px;color: #4A5D52;font-weight: 600;letter-spacing: 4px;margin: 0 0 10px;text-transform: uppercase;">
+      <span leaf="">03 · FOUR WAYS</span>
+    </p>
+    <h3 style="font-family: 'Noto Serif SC', Georgia, 'Times New Roman', serif;font-size: 22px;font-weight: 700;color: #2B2B2B;margin: 0 0 16px;letter-spacing: 0.5px;line-height: 1.4;">
+      <span leaf="">四个办法，三步应对</span>
+    </h3>
+    <section style="width: 40px;height: 2px;background: #4A5D52;">
+      <span leaf=""><br></span>
+    </section>
+  </section>
+
+<p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;color: #525252;padding: 0 16px;">
+<span leaf="">银行经理当场报了警，派出所的民警</span>
+<span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">10分钟</span></span>
+<span leaf="">就到了。民警看了一眼那张“</span>
+<span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">拘传令</span></span>
+<span leaf="">”，说：“大爷，这章是网上抠的，字是拼出来的。公安局不会打电话办案，更不会让你把钱转到什么‘安全账户’。”</span>
+</p>
+
+<p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;color: #525252;padding: 0 16px;">
+<span leaf="">李建国这才明白：对方知道他的身份证号和养老金数额，是因为他前几天在一个“</span>
+<span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">免费领毛巾</span></span>
+<span leaf="">”的摊子上填过一张表，姓名、电话、身份证号全写上去了。信息就是这样漏出去的。民警说，这类骗局专盯独居老人，套路就四步：先冒充公检法吓唬你，再用“</span>
+<span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">通缉令</span></span>
+<span leaf="">”照片唬住你，接着限时转账不让你思考，最后不让你告诉儿女，怕人戳破。</span>
+</p>
+
+<p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;color: #525252;padding: 0 16px;">
+<span leaf="">第一个办法：记住一句话——公检法办案，不会打电话让你转账。凡是电话里让你把钱转到“</span>
+<span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">安全账户</span></span>
+<span leaf="">”的，一律是骗子，不用想第二遍。记住这一句，就能挡住一半的骗局。这句话，贴在冰箱门上，跟那十二个字贴在一起。</span>
+</p>
+
+<p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;color: #525252;padding: 0 16px;">
+<span leaf="">第二个办法：凡是让你“</span>
+<span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">保密</span></span>
+<span leaf="">”、不让告诉儿女的，都是骗子。真警察办案不怕家属知道，骗子才怕你多一个人商量，多一个人戳破他。儿女不在身边，就给亲戚、给邻居打个电话，多一个人知道，就多一双眼睛。</span>
+</p>
+
+<p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;color: #525252;padding: 0 16px;">
+<span leaf="">第三个办法：收到“</span>
+<span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">通缉令</span></span>
+<span leaf="">”“</span>
+<span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">逮捕令</span></span>
+<span leaf="">”的照片，先挂电话，再打</span>
+<span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">110</span></span>
+<span leaf="">核实。110是免费的，一分钟就能问清楚，真假立见分晓，别自己在家里瞎琢磨。越琢磨越害怕，越害怕越容易上当。</span>
+</p>
+
+<p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;color: #525252;padding: 0 16px;">
+<span leaf="">第四个办法：</span>
+<span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">银行卡、密码、验证码</span></span>
+<span leaf="">，谁也不能给。银行柜员不会跟你要密码，警察也不会跟你要验证码，张口要这些的，都是骗子。银行卡和密码，是自己的东西，谁来要都不能给。</span>
+</p>
+
+<p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;color: #525252;padding: 0 16px;">
+<span leaf="">万一已经接了这种电话，记住三个步骤。第一步，马上挂断，不要多说一个字。第二步，给儿女打电话，把对方说的原话讲一遍。第三步，打</span>
+<span style="border-bottom: 1.5px solid #B5C8BC;font-weight: 500;"><span leaf="">110</span></span>
+<span leaf="">报警，把电话号码、对方说的话都留下来。</span>
+</p>
+
+  <!-- 组件 4 章节分割线 -->
+  <section style="padding: 0 16px;">
+    <section style="height: 1px;background: #E8E8E8;margin: 64px 0 0;">
+      <span leaf=""><br></span>
+    </section>
+  </section>
+
+  <!-- 章节标题 -->
+  <section style="margin-top: 64px;margin-bottom: 32px;padding: 0 16px;">
+    <p style="font-size: 10px;color: #4A5D52;font-weight: 600;letter-spacing: 4px;margin: 0 0 10px;text-transform: uppercase;">
+      <span leaf="">∞ · POSTSCRIPT</span>
+    </p>
+    <h3 style="font-family: 'Noto Serif SC', Georgia, 'Times New Roman', serif;font-size: 22px;font-weight: 700;color: #2B2B2B;margin: 0 0 16px;letter-spacing: 0.5px;line-height: 1.4;">
+      <span leaf="">不听、不信、不转账</span>
+    </h3>
+    <section style="width: 40px;height: 2px;background: #4A5D52;">
+      <span leaf=""><br></span>
+    </section>
+  </section>
+
+<p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;font-weight: 600;color: #2B2B2B;padding: 0 16px;">
+<span leaf="">十二个字，贴在冰箱门上，每天出门前念一遍：不听、不信、不转账，核实了再办。背下来，下次再有“公安局”打电话让你转钱，脑子里先蹦出这十二个字，手就不会往卡里掏。钱就还在自己的兜里。</span>
+</p>
+
+<p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: justify;font-weight: 600;color: #2B2B2B;padding: 0 16px;">
+<span leaf="">5万6千块，是李建国和老伴攒了半辈子的养老钱，差一点就没了。骗子怕的不是警察，是你多问一句、多打一个电话。你家老人接到过冒充公检法的电话吗？评论区说说你的经历，讲出来，就能提醒更多人。</span>
+</p>
+
+  <!-- 组件 14 END 结尾分割线 -->
+  <section style="padding: 0 16px;">
+    <section style="text-align: center;margin: 48px 0 40px;">
+      <section style="display: flex;align-items: center;justify-content: center;">
+        <span style="height: 1px;width: 48px;background: #E8E8E8;margin-right: 16px;"></span>
+        <span style="font-size: 10px;color: #A3A3A3;letter-spacing: 4px;font-weight: 400;"><span leaf="">END</span></span>
+        <span style="height: 1px;width: 48px;background: #E8E8E8;margin-left: 16px;"></span>
+      </section>
+    </section>
+  </section>
+
+  <!-- 尾部关注语（居中） -->
+  <section style="padding: 0 16px 40px;">
+    <p style="margin-bottom: 26px;font-size: 15px;line-height: 1.9;text-align: center;color: #525252;">
+      <span leaf="">关注本的收藏馆，每天一个老故事。</span>
+    </p>
+  </section>
+
+</section>
+  </div>
+</div>
+<script>
+  function gzhShowToast(msg){
+    var t=document.getElementById('gzhToast');
+    t.textContent=msg;t.classList.add('show');
+    clearTimeout(t._timer);
+    t._timer=setTimeout(function(){t.classList.remove('show');},2800);
+  }
+  function gzhCopy(){
+    var el=document.getElementById('gzh-content');
+    var html=el.innerHTML;
+    var text=el.innerText;
+    var btn=document.getElementById('gzhCopyBtn');
+    var ok=false;
+    var handler=null;
+    var ta=document.createElement('textarea');
+    try{
+      // Write the original HTML directly to avoid browser range serialization
+      // injecting values such as text-align:start into the copied markup.
+      handler=function(e){
+        if(!e.clipboardData)return;
+        e.clipboardData.setData('text/html',html);
+        e.clipboardData.setData('text/plain',text);
+        e.preventDefault();
+      };
+      document.addEventListener('copy',handler,{once:true});
+      ta.value=text;
+      ta.setAttribute('readonly','');
+      ta.style.position='fixed';
+      ta.style.left='-9999px';
+      ta.style.top='0';
+      document.body.appendChild(ta);
+      ta.focus();
+      ta.select();
+      ok=document.execCommand('copy');
+    }catch(e){
+      ok=false;
+    }finally{
+      if(ta.parentNode)ta.parentNode.removeChild(ta);
+      if(handler)document.removeEventListener('copy',handler);
+    }
+    if(ok){
+      gzhShowToast('✅ 已复制！去公众号编辑器按 Ctrl/⌘+V 粘贴即可');
+      var old=btn.textContent;btn.textContent='✅ 已复制';
+      setTimeout(function(){btn.textContent=old;},2200);
+    }else{
+      gzhShowToast('⚠ 浏览器阻止复制，请换 Edge/Chrome 后重试');
+    }
+  }
+</script>
+</body>
+</html>
